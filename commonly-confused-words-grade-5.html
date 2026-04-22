@@ -1,0 +1,3462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WordClarity · Grade 5</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+<meta name="description" content="This collection features 58 commonly confused word pairs for fifth‑grade learners. Each entry includes simple definitions with examples, plus a contrast sentence to help tell similar words apart. Perfect for building writing confidence.">
+<meta name="theme-color" content="#06131a">
+<style>
+:root {
+  --bg:       #06131a;
+  --panel:    #0b1b24;
+  --panel2:   #0e2230;
+  --stroke:   #7ad0e0;
+  --text:     #e7fbff;
+  --muted:    #9fd6df;
+  --muted2:   #4a6e78;
+  --bad:      #ff5c7a;
+  --good:     #6ef7c8;
+  --gold:     #f0c040;
+  --gold2:    #ffe080;
+  --s35:      rgba(122,208,224,.35);
+  --s60:      rgba(122,208,224,.60);
+  --s20:      rgba(122,208,224,.20);
+  --o15:      rgba(0,0,0,.15);
+  --o25:      rgba(0,0,0,.25);
+  --panel-a:  rgba(11,27,36,.90);
+  --good15:   rgba(110,247,200,.15);
+  --good60:   rgba(110,247,200,.60);
+  --bad12:    rgba(255,92,122,.12);
+  --bad55:    rgba(255,92,122,.55);
+  --gold10:   rgba(240,192,64,.10);
+  --gold50:   rgba(240,192,64,.50);
+}
+  /*** BRIGHT MODE (light-mode) VARIABLES ***/
+  body[data-theme="light"] {
+    --bg:       #f8fafb;
+    --panel:    #ffffff;
+    --panel2:   #f0f5f7;
+    --stroke:   #0066cc;
+    --text:     #1a1a1a;
+    --muted:    #555555;
+    --muted2:   #888888;
+    --bad:      #d32f2f;
+    --good:     #2e7d32;
+    --gold:     #f57f17;
+    --gold2:    #fbc02d;
+    --s35:      rgba(0,102,204,.35);
+    --s60:      rgba(0,102,204,.60);
+    --s20:      rgba(0,102,204,.20);
+    --o15:      rgba(0,0,0,.08);
+    --o25:      rgba(0,0,0,.15);
+    --panel-a:  rgba(255,255,255,.95);
+    --good15:   rgba(46,125,50,.10);
+    --good60:   rgba(46,125,50,.60);
+    --bad12:    rgba(211,47,47,.10);
+    --bad55:    rgba(211,47,47,.55);
+    --gold10:   rgba(245,127,23,.10);
+    --gold50:   rgba(245,127,23,.50);
+  }
+  
+  body {
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+
+*, *::before, *::after { box-sizing: border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: radial-gradient(900px 600px at 50% 0%, var(--panel2) 0%, var(--bg) 65%);
+  color: var(--text);
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+button { font-family: inherit; color: var(--text); cursor: pointer; }
+.wrapper { max-width: 680px; margin: 0 auto; padding: 0 14px; }
+.app-header {
+  text-align: center;
+  padding: 32px 10px 22px;
+  border-bottom: 1px solid var(--s20);
+}
+.app-header h1 {
+  font-family: Georgia, 'Times New Roman', 'Songti SC', serif;
+  font-size: clamp(2rem, 7vw, 2.8rem);
+  font-weight: 700;
+  color: var(--good);
+  letter-spacing: .01em;
+  text-shadow: 0 0 30px rgba(110,247,200,.25);
+  line-height: 1.15;
+}
+.app-header .tagline {
+  margin-top: 8px;
+  font-size: clamp(0.85rem, 3vw, 1rem);
+  color: var(--muted);
+  font-style: italic;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+.app-header .book-credit {
+  margin-top: 6px;
+  font-size: 0.75rem;
+  color: var(--muted2);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.header-star-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+.header-badge {
+  background: var(--panel-a);
+  border: 1px solid var(--s35);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.header-badge:hover { background: rgba(122,208,224,.08); border-color: var(--s60); }
+.header-badge.active { background: var(--good15); border-color: var(--good60); color: var(--good); }
+.group-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 18px;
+  background: var(--panel);
+  border: 1px solid var(--s35);
+  border-radius: 16px;
+  padding: 10px 14px;
+}
+.group-nav-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  flex: 1;
+}
+.group-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--muted2);
+  font-weight: 700;
+}
+.group-num {
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: var(--good);
+  letter-spacing: .02em;
+}
+.group-dots {
+  display: flex;
+  gap: 5px;
+  margin-top: 3px;
+}
+.group-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--muted2);
+  transition: background .2s, transform .2s;
+}
+.group-dot.active { background: var(--good); transform: scale(1.3); }
+.group-dot.done { background: var(--s60); }
+.nav-pill {
+  background: rgba(122,208,224,.08);
+  border: 1px solid var(--s35);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--muted);
+  transition: all .15s;
+  white-space: nowrap;
+}
+.nav-pill:hover:not(:disabled) { background: rgba(122,208,224,.15); border-color: var(--s60); color: var(--text); }
+.nav-pill:disabled { opacity: .35; pointer-events: none; }
+.word-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 0 2px;
+}
+.word-nav-center {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  justify-content: center;
+}
+.word-counter {
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+.word-counter span { color: var(--text); }
+.icon-btn {
+  background: rgba(122,208,224,.08);
+  border: 1px solid var(--s35);
+  border-radius: 50%;
+  width: 36px; height: 36px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+  transition: all .15s;
+  color: var(--muted);
+}
+.icon-btn:hover { background: rgba(122,208,224,.15); border-color: var(--s60); color: var(--text); }
+.icon-btn.starred { color: var(--gold); border-color: var(--gold50); background: var(--gold10); }
+.icon-btn:disabled { opacity: .3; pointer-events: none; }
+.word-card {
+  margin-top: 10px;
+  background: linear-gradient(160deg, rgba(14,34,48,.85), rgba(11,27,36,.95));
+  border: 1px solid var(--s35);
+  border-radius: 22px;
+  overflow: hidden;
+  transition: border-color .2s;
+}
+.word-card-top {
+  padding: 20px 20px 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid var(--s20);
+}
+.word-left { display: flex; flex-direction: column; gap: 4px; }
+.word-display {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: clamp(1.7rem, 6vw, 2.2rem);
+  font-weight: 900;
+  color: var(--gold);
+  letter-spacing: .02em;
+  line-height: 1;
+  text-shadow: 0 0 20px rgba(240,192,64,.2);
+  text-align: left;
+}
+.pron-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pron-text {
+  font-size: 1.1rem;
+  color: var(--muted);
+  font-weight: 500;
+  letter-spacing: .03em;
+}
+.speak-btn {
+  background: var(--good15);
+  border: 1px solid var(--good60);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--good);
+  transition: all .15s;
+}
+.speak-btn:hover { background: rgba(110,247,200,.25); }
+.chapter-badge {
+  background: rgba(122,208,224,.08);
+  border: 1px solid var(--s35);
+  border-radius: 8px;
+  padding: 4px 9px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  white-space: nowrap;
+  align-self: flex-start;
+}
+.definition-block {
+  padding: 14px 20px 16px;
+  border-bottom: 1px solid var(--s20);
+}
+.def-en {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: rgba(231,251,255,.9);
+  text-align: left;
+}
+.def-zh {
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: var(--muted);
+  margin-top: 4px;
+  font-weight: 500;
+  text-align: left;
+}
+.sentence-tab-row {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--s20);
+}
+.sent-tab {
+  flex: 1;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 10px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted2);
+  transition: all .15s;
+  text-align: center;
+}
+.sent-tab:hover { color: var(--muted); background: rgba(122,208,224,.04); }
+.sent-tab.active {
+  color: var(--good);
+  border-bottom-color: var(--good);
+  background: rgba(110,247,200,.04);
+}
+.sentence-content {
+  padding: 18px 20px 20px;
+}
+.sent-en {
+  font-family: Georgia, 'Times New Roman', 'Songti SC', serif;
+  font-size: clamp(1.08rem, 3.5vw, 1.18rem);
+  line-height: 1.85;
+  color: rgba(231,251,255,.88);
+  font-style: italic;
+  text-align: left;
+}
+.sent-zh {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: var(--muted);
+  margin-top: 12px;
+  font-weight: 400;
+  padding-top: 12px;
+  border-top: 1px solid var(--s20);
+  text-align: left;
+}
+.sent-en .hl {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--gold2);
+  background: rgba(240,192,64,.08);
+  border-radius: 3px;
+  padding: 0 2px;
+}
+.quiz-phase-label {
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted2);
+  margin-bottom: 10px;
+}
+.quiz-section {
+  margin-top: 14px;
+  background: var(--panel);
+  border: 1px solid var(--s35);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.quiz-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  cursor: pointer;
+  user-select: none;
+  transition: background .15s;
+}
+.quiz-header:hover { background: rgba(122,208,224,.05); }
+.quiz-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.quiz-title {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--text);
+}
+.quiz-subtitle {
+  font-size: 0.75rem;
+  color: var(--muted2);
+  margin-top: 1px;
+}
+.quiz-score-badge {
+  background: var(--good15);
+  border: 1px solid var(--good60);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--good);
+  display: none;
+}
+.quiz-toggle-icon { font-size: 0.85rem; color: var(--muted2); transition: transform .2s; }
+.quiz-toggle-icon.open { transform: rotate(180deg); }
+.quiz-body {
+  display: none;
+  padding: 0 18px 18px;
+  border-top: 1px solid var(--s20);
+}
+.quiz-body.open { display: block; }
+.quiz-progress-bar {
+  height: 4px;
+  background: rgba(122,208,224,.12);
+  border-radius: 999px;
+  margin: 14px 0 16px;
+  overflow: hidden;
+}
+.quiz-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--good), #4edfc9);
+  border-radius: 999px;
+  transition: width .3s ease;
+}
+.quiz-q-num {
+  font-size: 0.75rem;
+  color: var(--muted2);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  margin-bottom: 10px;
+}
+.quiz-sentence {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: clamp(1.05rem, 3vw, 1.15rem);
+  line-height: 1.8;
+  color: rgba(231,251,255,.9);
+  background: rgba(122,208,224,.05);
+  border: 1px solid var(--s20);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+.blank { color: var(--gold); font-style: normal; font-weight: 700; letter-spacing: .1em; }
+.quiz-choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.choice-btn {
+  background: rgba(122,208,224,.06);
+  border: 1px solid var(--s35);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text);
+  text-align: left;
+  transition: all .15s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.choice-btn:hover:not(:disabled) { background: rgba(122,208,224,.12); border-color: var(--s60); }
+.choice-btn .choice-label {
+  background: var(--s35);
+  border-radius: 4px;
+  width: 20px; height: 20px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+.choice-btn.correct { background: var(--good15); border-color: var(--good60); color: var(--good); }
+.choice-btn.wrong   { background: var(--bad12);  border-color: var(--bad55);  color: var(--bad); }
+.choice-btn:disabled { pointer-events: none; opacity: .7; }
+.quiz-feedback {
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  display: none;
+}
+.quiz-feedback.correct-fb { background: var(--good15); color: var(--good); border: 1px solid var(--good60); }
+.quiz-feedback.wrong-fb   { background: var(--bad12);  color: var(--bad);  border: 1px solid var(--bad55); }
+.quiz-next-btn {
+  background: rgba(122,208,224,.1);
+  border: 1px solid var(--s60);
+  border-radius: 999px;
+  padding: 8px 20px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--text);
+  display: none;
+  transition: background .15s;
+}
+.quiz-next-btn:hover { background: rgba(122,208,224,.18); }
+.quiz-result {
+  display: none;
+  text-align: center;
+  padding: 16px 0 4px;
+}
+.quiz-result-score {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--good);
+  line-height: 1;
+}
+.quiz-result-label {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 4px;
+  margin-bottom: 14px;
+}
+.quiz-result-btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.quiz-retry-btn {
+  background: var(--good15);
+  border: 1px solid var(--good60);
+  border-radius: 999px;
+  padding: 8px 20px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--good);
+  transition: background .15s;
+}
+.quiz-retry-btn:hover { background: rgba(110,247,200,.25); }
+.quiz-start-area {
+  padding: 16px 0 4px;
+  text-align: center;
+}
+.quiz-start-desc {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+.quiz-start-btn {
+  background: var(--good15);
+  border: 1px solid var(--good60);
+  border-radius: 999px;
+  padding: 10px 28px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--good);
+  transition: background .15s;
+}
+.quiz-start-btn:hover { background: rgba(110,247,200,.25); }
+.quiz-skip-btn {
+  background: none;
+  border: none;
+  color: var(--muted2);
+  font-size: 0.78rem;
+  margin-left: 14px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.starred-section {
+  margin-top: 14px;
+  background: var(--panel);
+  border: 1px solid var(--s35);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.starred-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  cursor: pointer;
+  user-select: none;
+  transition: background .15s;
+}
+.starred-header:hover { background: rgba(240,192,64,.04); }
+.starred-header-left { display: flex; align-items: center; gap: 10px; }
+.starred-title { font-size: 0.9rem; font-weight: 800; color: var(--text); }
+.starred-count {
+  background: var(--gold10);
+  border: 1px solid var(--gold50);
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+.starred-body { display: none; padding: 0 18px 18px; border-top: 1px solid var(--s20); }
+.starred-body.open { display: block; }
+.starred-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 14px;
+}
+.starred-chip {
+  background: var(--gold10);
+  border: 1px solid var(--gold50);
+  border-radius: 999px;
+  padding: 5px 13px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--gold);
+  cursor: pointer;
+  transition: all .15s;
+}
+.starred-chip:hover { background: rgba(240,192,64,.18); }
+.starred-empty {
+  padding-top: 14px;
+  font-size: 0.85rem;
+  color: var(--muted2);
+  font-style: italic;
+  text-align: center;
+}
+.my-sentences-block {
+  padding: 16px 20px 18px;
+  border-top: 1px solid var(--s20);
+}
+.my-sent-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.my-sent-title {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--muted);
+  letter-spacing: .02em;
+}
+.my-sent-counter {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--muted2);
+  background: var(--o25);
+  border: 1px solid var(--s20);
+  border-radius: 999px;
+  padding: 2px 9px;
+}
+.my-sent-counter.full { color: var(--gold); border-color: var(--gold50); background: var(--gold10); }
+.my-sent-input-row {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+.my-sent-input {
+  flex: 1;
+  background: rgba(122,208,224,.06);
+  border: 1px solid var(--s35);
+  border-radius: 12px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.88rem;
+  padding: 9px 13px;
+  outline: none;
+  transition: border-color .15s;
+  min-width: 0;
+}
+.my-sent-input:focus { border-color: var(--s60); background: rgba(122,208,224,.09); }
+.my-sent-input::placeholder { color: var(--muted2); }
+.my-sent-save-btn {
+  background: rgba(122,208,224,.1);
+  border: 1px solid var(--s60);
+  border-radius: 12px;
+  padding: 9px 16px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--stroke);
+  white-space: nowrap;
+  transition: background .15s;
+  flex-shrink: 0;
+}
+.my-sent-save-btn:hover { background: rgba(122,208,224,.2); }
+.my-sent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 10px;
+}
+.my-sent-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background: rgba(122,208,224,.05);
+  border: 1px solid var(--s20);
+  border-radius: 10px;
+  padding: 9px 12px;
+}
+.my-sent-num {
+  font-size: 0.68rem;
+  font-weight: 900;
+  color: var(--muted2);
+  background: var(--s20);
+  border-radius: 4px;
+  padding: 2px 6px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.my-sent-text {
+  flex: 1;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: rgba(231,251,255,.85);
+}
+.my-sent-del {
+  background: none;
+  border: none;
+  color: var(--muted2);
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0 3px;
+  flex-shrink: 0;
+  opacity: .6;
+  transition: color .15s, opacity .15s;
+}
+.my-sent-del:hover { color: var(--bad); opacity: 1; }
+.starred-quiz-divider {
+  height: 1px;
+  background: var(--s20);
+  margin: 14px 0;
+}
+.sq-start-area { text-align: center; padding-bottom: 4px; }
+.sq-desc {
+  font-size: 0.82rem;
+  color: var(--muted2);
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+.sq-unlock-hint {
+  font-size: 0.75rem;
+  color: var(--muted2);
+  font-style: italic;
+}
+footer {
+  margin-top: 36px;
+  padding: 20px 14px 28px;
+  border-top: 1px solid var(--s20);
+  text-align: center;
+}
+.footer-author {
+  font-size: 0.8rem;
+  color: var(--muted2);
+  line-height: 1.9;
+}
+.footer-author a { color: var(--muted); text-decoration: none; }
+.footer-author a:hover { color: var(--stroke); }
+.footer-quote {
+  margin-top: 12px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 0.82rem;
+  color: var(--muted2);
+  max-width: 440px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.7;
+}
+#toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  background: rgba(11,27,36,.96);
+  border: 1px solid var(--s60);
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s, transform .2s;
+  white-space: nowrap;
+  z-index: 9999;
+}
+#toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+#toast.gold { border-color: var(--gold50); color: var(--gold); }
+#toast.good { border-color: var(--good60); color: var(--good); }
+@media (max-width: 480px) {
+  .word-card-top { flex-wrap: wrap; }
+  .quiz-choices { grid-template-columns: 1fr; }
+  .group-dots { display: none; }
+  .nav-pill { padding: 7px 12px; font-size: 0.8rem; }
+}
+.synan-block {
+  padding: 10px 20px 14px;
+  border-bottom: 1px solid var(--s20);
+  display: flex; gap: 14px; flex-wrap: wrap;
+}
+.synan-group { flex: 1; min-width: 0; }
+.synan-label {
+  font-size: 0.65rem; font-weight: 900; text-transform: uppercase;
+  letter-spacing: .1em; margin-bottom: 5px;
+}
+.synan-label.syn { color: var(--good); }
+.synan-label.ant { color: var(--bad); }
+.synan-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.synan-chip {
+  font-size: 0.75rem; font-weight: 600; padding: 3px 9px;
+  border-radius: 999px;
+}
+.synan-chip.syn { background: rgba(110,247,200,.1); border: 1px solid rgba(110,247,200,.35); color: var(--good); }
+.synan-chip.ant { background: rgba(255,92,122,.08); border: 1px solid rgba(255,92,122,.3);  color: var(--bad); }
+.spell-content { padding: 18px 20px 22px; }
+.spell-sentence {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: clamp(1.08rem, 3.5vw, 1.18rem);
+  line-height: 1.85;
+  color: rgba(231,251,255,.88);
+  margin-bottom: 18px;
+}
+.spell-sentence .hl { font-style: normal; font-weight: 700; color: var(--gold2); }
+.spell-boxes {
+  display: flex; flex-wrap: wrap; gap: 6px;
+  justify-content: center; margin-bottom: 18px;
+}
+.spell-box {
+  width: 40px; height: 46px;
+  border: 2px solid var(--s35);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; font-weight: 800; text-transform: lowercase;
+  background: rgba(122,208,224,.05);
+  transition: border-color .15s, background .15s;
+  flex-shrink: 0;
+}
+.spell-box.filled   { border-color: var(--s60); background: rgba(122,208,224,.1); color: var(--text); }
+.spell-box.correct  { border-color: var(--good); background: rgba(110,247,200,.15); color: var(--good); }
+.spell-box.wrong    { border-color: var(--bad);  background: rgba(255,92,122,.12);  color: var(--bad); }
+.spell-box.cursor   { border-color: var(--gold); animation: spell-blink .9s ease infinite; }
+@keyframes spell-blink { 0%,100% { border-color: var(--gold); } 50% { border-color: transparent; } }
+.spell-input-row {
+  display: flex; gap: 8px; align-items: center; justify-content: center; flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.spell-input {
+  background: rgba(122,208,224,.06); border: 1px solid var(--s35);
+  border-radius: 12px; color: var(--text); font-family: inherit;
+  font-size: 1rem; font-weight: 700; padding: 9px 14px; outline: none;
+  width: 180px; text-align: center; letter-spacing: .12em;
+  transition: border-color .15s;
+}
+.spell-input:focus { border-color: var(--s60); }
+.spell-input::placeholder { color: var(--muted2); font-weight: 400; letter-spacing: 0; }
+.spell-check-btn {
+  background: var(--good15); border: 1px solid var(--good60);
+  border-radius: 12px; padding: 9px 18px;
+  font-size: .88rem; font-weight: 800; color: var(--good);
+  transition: background .15s;
+}
+.spell-check-btn:hover { background: rgba(110,247,200,.25); }
+.spell-reveal-btn {
+  background: none; border: none; color: var(--muted2);
+  font-size: .78rem; text-decoration: underline; cursor: pointer;
+  display: block; text-align: center; margin-top: 4px;
+}
+.spell-feedback {
+  text-align: center; font-size: .9rem; font-weight: 800;
+  padding: 10px; border-radius: 10px; margin-top: 4px; display: none;
+}
+.spell-feedback.ok  { background: var(--good15); color: var(--good); border: 1px solid var(--good60); }
+.spell-feedback.err { background: var(--bad12);  color: var(--bad);  border: 1px solid var(--bad55); }
+.spell-hint-row { text-align: center; margin-bottom: 10px; }
+.spell-hint-text { font-size: .78rem; color: var(--muted2); font-style: italic; }
+
+/* ── Print button ─────────────────────────────────────── */
+.print-btn { margin-left: 8px; }
+.header-star-row { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px; }
+
+/* ── Print styles ─────────────────────────────────────── */
+@media print {
+  body * { visibility: hidden; }
+  #printContainer, #printContainer * { visibility: visible; }
+  #printContainer { display: block !important; position: absolute; inset: 0; background: white; }
+}
+
+.flashcard-container {
+  display: none;
+  padding: 20px;
+  text-align: center;
+}
+.flashcard-container.active {
+  display: block;
+}
+.flashcard-flip {
+  perspective: 1000px;
+  margin-bottom: 24px;
+}
+.flashcard-inner {
+  position: relative;
+  width: 100%;
+  min-height: 280px;
+  background: linear-gradient(160deg, rgba(14,34,48,.85), rgba(11,27,36,.95));
+  border: 1px solid rgba(122,208,224,.3);
+  border-radius: 18px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all .3s ease;
+  transform-style: preserve-3d;
+}
+.flashcard-inner:hover {
+  border-color: rgba(122,208,224,.6);
+  background: linear-gradient(160deg, rgba(14,34,48,.9), rgba(11,27,36,1));
+}
+.flashcard-label {
+  font-size: 0.72rem;
+  color: var(--muted2);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+.flashcard-content {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--good);
+  line-height: 1.6;
+  text-shadow: 0 0 20px rgba(110,247,200,.15);
+}
+.flashcard-word-main {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--good);
+  margin-bottom: 8px;
+  text-shadow: 0 0 20px rgba(110,247,200,.15);
+  text-align: center;
+}
+.flashcard-pron {
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-weight: 500;
+  font-style: italic;
+  margin: 6px 0;
+}
+.flashcard-pos-display {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #0a8a5e;
+  background: rgba(110, 247, 200, 0.1);
+  border: 1px solid rgba(110, 247, 200, 0.3);
+  border-radius: 4px;
+  padding: 4px 8px;
+  margin: 6px 0;
+  min-height: 20px;
+}
+.flashcard-hear {
+  background: var(--good15);
+  border: 1px solid var(--good60);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--good);
+  cursor: pointer;
+  transition: all .15s;
+  margin-left: 8px;
+  display: inline-block;
+}
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: rgba(110, 247, 200, 0.15);
+  border: 1px solid rgba(110, 247, 200, 0.4);
+  color: #6ef7c8;
+  margin: 0 4px;
+}
+.badge-pos {
+  display: inline-block !important;
+  background: rgba(110, 247, 200, 0.15) !important;
+  border: 1px solid rgba(110, 247, 200, 0.4) !important;
+  color: #6ef7c8 !important;
+  padding: 4px 10px !important;
+  border-radius: 999px !important;
+  font-size: 0.75rem !important;
+  font-weight: 700 !important;
+  margin: 0 4px !important;
+}
+body[data-theme="light"] .badge-pos {
+  color: #0a8a5e !important;
+  background: rgba(10, 138, 94, 0.1) !important;
+  border-color: rgba(10, 138, 94, 0.4) !important;
+}
+
+.flashcard-hear:hover {
+  background: var(--good25);
+  border-color: var(--good);
+}
+.flashcard-pos {
+  display: inline-block;
+  background: rgba(122,208,224,.15);
+  border: 1px solid rgba(122,208,224,.4);
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+  margin-right: 8px;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+.flashcard-def-en {
+  font-size: 1.1rem;
+  color: rgba(231,251,255,.9);
+  font-family: inherit;
+  font-weight: 600;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+.flashcard-def-zh {
+  font-size: 1.05rem;
+  color: var(--muted);
+  font-weight: 500;
+  line-height: 1.7;
+}
+.flashcard-hint {
+  font-size: 0.75rem;
+  color: var(--muted2);
+  margin-top: 12px;
+  font-style: italic;
+}
+.flashcard-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.flashcard-progress {
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-weight: 700;
+  min-width: 60px;
+}
+.flashcard-btn {
+  background: rgba(122,208,224,.1);
+  border: 1px solid var(--s60);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--text);
+  cursor: pointer;
+  transition: all .15s;
+}
+.flashcard-btn:hover:not(:disabled) {
+  background: rgba(122,208,224,.2);
+  border-color: var(--s60);
+}
+.flashcard-btn:disabled {
+  opacity: .35;
+  cursor: not-allowed;
+}
+
+/* THEME TOGGLE BUTTON */
+.theme-toggle-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(122,208,224,.15);
+  border: 1px solid rgba(122,208,224,.5);
+  color: #6ef7c8;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.theme-toggle-btn:hover {
+  background: rgba(122,208,224,.25);
+  border-color: rgba(122,208,224,.8);
+  transform: scale(1.1);
+}
+
+/* LIGHT MODE - FULL UI (improved contrast) */
+body[data-theme="light"] {
+  background: #f8f6f1 !important;
+  color: #1a1a1a !important;
+}
+body[data-theme="light"] .book-app,
+body[data-theme="light"] .app-container,
+body[data-theme="light"] .creator-wrap {
+  background: #f8f6f1 !important;
+  color: #1a1a1a !important;
+}
+body[data-theme="light"] .book-header,
+body[data-theme="light"] .book-title,
+body[data-theme="light"] .tab-content,
+body[data-theme="light"] .section,
+body[data-theme="light"] .card,
+body[data-theme="light"] .panel {
+  background: #ffffff !important;
+  border-color: #d0d5cc !important;
+  color: #1a1a1a !important;
+}
+body[data-theme="light"] h1,
+body[data-theme="light"] h2,
+body[data-theme="light"] h3,
+body[data-theme="light"] .book-header h1 {
+  color: #1e7a2f !important;
+  text-shadow: 0 0 22px rgba(30,122,47,.12) !important;
+}
+body[data-theme="light"] p,
+body[data-theme="light"] .tagline,
+body[data-theme="light"] .description {
+  color: #2c2c2c !important;
+}
+body[data-theme="light"] input,
+body[data-theme="light"] textarea,
+body[data-theme="light"] select {
+  background: #f4f2eb !important;
+  border-color: #d0d5cc !important;
+  color: #1a1a1a !important;
+}
+body[data-theme="light"] input:focus,
+body[data-theme="light"] textarea:focus,
+body[data-theme="light"] select:focus {
+  border-color: #1e7a2f !important;
+  background: #f0f4f0 !important;
+  box-shadow: 0 0 0 3px rgba(30,122,47,.15) !important;
+}
+body[data-theme="light"] button,
+body[data-theme="light"] .btn {
+  background: rgba(30,122,47,.13) !important;
+  border-color: rgba(30,122,47,.5) !important;
+  color: #1e7a2f !important;
+}
+body[data-theme="light"] button:hover,
+body[data-theme="light"] .btn:hover {
+  background: rgba(30,122,47,.24) !important;
+}
+body[data-theme="light"] .theme-toggle-btn {
+  background: rgba(44,102,73,.12) !important;
+  border-color: rgba(44,102,73,.45) !important;
+  color: #1e7a2f !important;
+}
+body[data-theme="light"] .theme-toggle-btn:hover {
+  background: rgba(44,102,73,.25) !important;
+  transform: scale(1.08);
+}
+body[data-theme="light"] .tab-btn {
+  border-color: #e2e7df !important;
+  color: #4a4a4a !important;
+}
+body[data-theme="light"] .tab-btn.active {
+  background: rgba(30,122,47,.09) !important;
+  border-bottom-color: #1e7a2f !important;
+  color: #1e7a2f !important;
+}
+/* Word cards and flashcards – light background, dark text */
+body[data-theme="light"] .word-card,
+body[data-theme="light"] .flashcard,
+body[data-theme="light"] .flip-card,
+body[data-theme="light"] .flashcard-inner,
+body[data-theme="light"] .word-card-top,
+body[data-theme="light"] .definition-block,
+body[data-theme="light"] .sentence-tab-row,
+body[data-theme="light"] .sentence-content,
+body[data-theme="light"] .my-sentences-block {
+  background: #ffffff !important;
+  border-color: #d0d5cc !important;
+  color: #1a1a1a !important;
+}
+body[data-theme="light"] .word-display {
+  color: #0d0d0d !important;
+  text-shadow: none !important;
+}
+body[data-theme="light"] .pron-text,
+body[data-theme="light"] .pron-row {
+  color: #3a3a3a !important;
+}
+body[data-theme="light"] .def-en {
+  color: #1a1a1a !important;
+}
+body[data-theme="light"] .def-zh {
+  color: #3a3a3a !important;
+}
+body[data-theme="light"] .sent-en {
+  color: #1a1a1a !important;
+}
+body[data-theme="light"] .sent-zh {
+  color: #3a3a3a !important;
+}
+body[data-theme="light"] .synan-block,
+body[data-theme="light"] .synan-group {
+  background: #faf9f5 !important;
+  border-color: #e2e7df !important;
+}
+body[data-theme="light"] .synan-chips {
+  background: transparent !important;
+}
+body[data-theme="light"] .synan-chip.syn {
+  background: rgba(30,122,47,.12) !important;
+  border-color: rgba(30,122,47,.4) !important;
+  color: #1e7a2f !important;
+}
+body[data-theme="light"] .synan-chip.ant {
+  background: rgba(200,40,40,.12) !important;
+  border-color: rgba(200,40,40,.4) !important;
+  color: #c02828 !important;
+}
+body[data-theme="light"] .alert,
+body[data-theme="light"] .alert-success {
+  background: rgba(30,122,47,.10) !important;
+  border-color: rgba(30,122,47,.40) !important;
+  color: #1e7a2f !important;
+}
+body[data-theme="light"] code,
+body[data-theme="light"] pre {
+  background: #f4f2eb !important;
+  border-color: #d0d5cc !important;
+  color: #1a1a1a !important;
+}
+/* Flashcard specific overrides */
+body[data-theme="light"] .flashcard-container .flashcard-inner {
+  background: linear-gradient(160deg, #ffffff, #f8f8f8) !important;
+  border: 1px solid #d0d5cc !important;
+  color: #1a1a1a !important;
+  text-align: center !important;
+}
+body[data-theme="light"] .flashcard-container .flashcard-word-main {
+  color: #1e7a2f !important;
+}
+body[data-theme="light"] .flashcard-container .flashcard-pro {
+  color: #3a3a3a !important;
+}
+body[data-theme="light"] .flashcard-container .flashcard-pos {
+  background: rgba(30,122,47,.1) !important;
+  border-color: rgba(30,122,47,.3) !important;
+  color: #0a3d1f !important;
+}
+body[data-theme="light"] .flashcard-container .flashcard-def-en {
+  color: #1a1a1a !important;
+}
+body[data-theme="light"] .flashcard-container .flashcard-def-zh {
+  color: #3a3a3a !important;
+}
+body[data-theme="light"] .flashcard-container .flashcard-hear {
+  background: rgba(30,122,47,.15) !important;
+  border-color: rgba(30,122,47,.6) !important;
+  color: #1e7a2f !important;
+}
+body[data-theme="light"] .flashcard-pos-display {
+  color: #0a3d1f !important;
+  background: rgba(30,122,47,.12) !important;
+  border-color: rgba(30,122,47,.4) !important;
+}
+/* Center align flashcard content in dark mode */
+.flashcard-container .flashcard-inner {
+  text-align: center !important;
+}
+</style>
+</head>
+<body>
+<div id="ctToast"></div>
+<button class="theme-toggle-btn" id="themeToggle" title="Toggle theme">🌙</button>
+
+
+<div id="toast"></div>
+
+<div class="wrapper">
+  <div class="app-header">
+    <h1>WordClarity: Commonly Confused Words, Grade 5</h1>
+    <div class="tagline">Master tricky word pairs with fun, clear examples.</div>
+    <div class="book-credit">58 words &middot; 58 sentences &middot; Compiled from Standard English Usage's Commonly Confused Words, Grade 5</div>
+    <div class="header-star-row" style="justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+    <div style="display: flex; align-items: center; gap: 12px;">
+      <div style="font-size: 0.75rem; color: var(--muted2); text-transform: uppercase; letter-spacing: 0.05em;">Progress</div>
+      <div style="font-size: 0.9rem; color: var(--good); font-weight: 700;" id="progressBadge">0/{{TOTAL_WORDS}} mastered</div>
+    </div>
+    <div style="display: flex; gap: 8px; align-items: center;">
+      <button class="header-badge" id="helpBtn" onclick="openHelpModal()" title="Help & Keyboard Shortcuts">❓ Help</button>
+    </div>
+  </div>
+
+  <div id="progressBar" style="height: 4px; background: rgba(122,208,224,.12); border-radius: 999px; margin: 8px 0; overflow: hidden;">
+    <div style="height: 100%; background: linear-gradient(90deg, var(--good), #4edfc9); width: 0%; transition: width 0.3s ease;" id="progressFill"></div>
+  </div>
+
+  <div class="header-star-row" style="justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+    <div style="display: flex; align-items: center; gap: 12px;">
+      
+      <button class="header-badge" id="starredToggleBtn">⭐ Starred Words (<span id="starredCountHeader">0</span>)</button>
+      <button class="header-badge print-btn" id="printBtn" onclick="openPrintModal()">🖨️ Print</button>
+    </div>
+  </div>
+
+  <div class="group-nav">
+    <button class="nav-pill" id="prevGroupBtn">← Prev</button>
+    <div class="group-nav-center">
+      <div class="group-label">Group</div>
+      <div class="group-num" id="groupNumDisplay">1 / 10</div>
+      <div class="group-dots" id="groupDots"></div>
+    </div>
+    <button class="nav-pill" id="nextGroupBtn">Next →</button>
+  </div>
+
+  <div class="word-nav">
+    <button class="nav-pill" id="prevWordBtn">←</button>
+    <div class="word-nav-center">
+      <div class="word-counter">Word <span id="wordNumDisplay">1</span> / <span id="groupSizeDisplay">10</span></div>
+      <button class="icon-btn" id="starBtn" title="Star this word">☆</button>
+      <button class="icon-btn" id="speakBtn" title="Hear pronunciation">🔊</button>
+    </div>
+    <button class="nav-pill" id="nextWordBtn">Next →</button>
+  </div>
+
+  <div class="word-card" id="wordCard">
+    <div class="word-card-top">
+      <div class="word-left">
+        <div class="word-display" id="wordDisplay">—</div><div id="collocationDisplay" style="display:none; font-size:0.85rem; color:var(--muted); font-style:italic; margin-top:4px;"></div>
+        <div class="pron-row">
+          <span class="pron-text" id="pronDisplay">—</span>
+          <button class="speak-btn" id="speakBtn2">🔊 Hear it</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="definition-block">
+      <div class="def-en" id="defEn">—</div>
+      <div class="def-zh" id="defZh">—</div>
+    </div>
+
+    <div class="synan-block" id="synanBlock">
+      <div class="synan-group">
+        <div class="synan-label syn">Synonyms</div>
+        <div class="synan-chips" id="synChips"></div>
+      </div>
+      <div class="synan-group">
+        <div class="synan-label ant">Antonyms</div>
+        <div class="synan-chips" id="antChips"></div>
+      </div>
+    </div>
+
+    <div class="sentence-tab-row">
+      <button class="sent-tab active" id="tabNovel" title="Meaning">📖 Meaning</button>
+      <button class="sent-tab" id="tabAI" title="Use">💡 Use</button>
+      <button class="sent-tab" id="tabFlashcard">📇 Flashcard</button>
+    </div>
+
+    <div class="sentence-content" id="sentenceContent">
+      <div style="display: flex; gap: 12px; align-items: flex-start; margin-bottom: 12px;">
+        <div class="sent-en" id="sentEn" style="flex: 1;">—</div>
+        <button id="sentenceHearBtn" style="flex-shrink: 0; padding: 8px 14px; background: rgba(122,208,224,.12); border: 1.5px solid rgba(122,208,224,.4); border-radius: 8px; color: #7AD0E0; cursor: pointer; font-weight: 600; white-space: nowrap; font-size: 0.85rem;" onclick="const e=document.getElementById(\'sentEn\');if(e){let t=e.textContent;if(t&&t!==\'—\'){t=t.replace(/<[^>]*>/g,\'\');if(t.trim())speak(t);}}">🔊 Hear</button>
+      </div>
+      <div class="sent-zh" id="sentZh">—</div>
+    </div>
+
+    <div class="flashcard-container" id="flashcardContainer">
+      <div class="flashcard-nav">
+        <button class="flashcard-btn" id="flashPrevBtn" title="Previous card">← Prev</button>
+        <div class="flashcard-progress" id="flashProgress">1 / 10</div>
+        <button class="flashcard-btn" id="flashNextBtn" title="Next card">Next →</button>
+      </div>
+      <div class="flashcard-flip" id="flashFlip">
+        <div class="flashcard-inner" id="flashInner" onclick="toggleFlashcard()">
+          <div class="flashcard-label" id="flashLabel">Word</div>
+          <div class="flashcard-content" id="flashContent">—</div>
+          <div class="flashcard-hint">Tap to reveal</div>
+        </div>
+      </div>
+      <button class="icon-btn" id="flashStarBtn" title="Star this word" style="margin-bottom: 14px;">⭐</button>
+    </div>
+
+    <div class="my-sentences-block">
+      <div class="my-sent-header">
+        <span class="my-sent-title">✍️ My Sentences</span>
+        <span class="my-sent-counter" id="mySentCounter">0 / 3</span>
+      </div>
+      <div class="my-sent-input-row">
+        <input type="text" class="my-sent-input" id="mySentInput"
+          placeholder="Write your own sentence using this word…"
+          autocomplete="off" autocorrect="off" spellcheck="false">
+        <button class="my-sent-save-btn" id="mySentSaveBtn">Save</button>
+      </div>
+      <div class="my-sent-list" id="mySentList"></div>
+    </div>
+  </div>
+
+  <div class="quiz-section" id="quizSection">
+    <div class="quiz-header" id="quizHeader">
+      <div class="quiz-header-left">
+        <div>
+          <div class="quiz-title">📝 Group Quiz</div>
+          <div class="quiz-subtitle" id="quizSubtitle">Part 1: Choose · Part 2: Spell</div>
+        </div>
+        <div class="quiz-score-badge" id="quizScoreBadge">—</div>
+      </div>
+      <div>
+        <span class="quiz-toggle-icon" id="quizToggleIcon">▾</span>
+      </div>
+    </div>
+    <div class="quiz-body" id="quizBody">
+      <div class="quiz-start-area" id="quizStartArea">
+        <div class="quiz-start-desc" id="quizStartDesc">Test yourself on Group 1. Fill in the blanks using words from this group.</div>
+        <button class="quiz-start-btn" id="quizStartBtn">Start Quiz</button>
+        <button class="quiz-skip-btn" id="quizSkipBtn">Skip</button>
+      </div>
+      <div id="quizQuestionArea" style="display:none;">
+        <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quizProgressFill"></div></div>
+        <div class="quiz-q-num" id="quizQNum">Question 1 / 10</div>
+
+        <div id="quizPhase1">
+          <div class="quiz-phase-label">📖 Choose the word</div>
+          <div class="quiz-sentence" id="quizSentence">—</div>
+          <div class="quiz-choices" id="quizChoices"></div>
+          <div class="quiz-feedback" id="quizFeedback"></div>
+        </div>
+
+        <div id="quizPhase2" style="display:none;">
+          <div class="quiz-phase-label">💡 Spell the word — AI example sentence</div>
+          <div class="quiz-sentence" id="qSpellSentence">—</div>
+          <div class="spell-boxes" id="qSpellBoxes"></div>
+          <div class="spell-input-row">
+            <input type="text" class="spell-input" id="qSpellInput"
+              placeholder="type the word…"
+              autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+            <button class="spell-check-btn" id="qSpellCheckBtn">Check</button>
+          </div>
+          <button class="spell-reveal-btn" id="qSpellRevealBtn">Show answer</button>
+          <div class="quiz-feedback" id="qSpellFeedback"></div>
+        </div>
+
+        <button class="quiz-next-btn" id="quizNextBtn" style="display:none;">Next →</button>
+      </div>
+      <div class="quiz-result" id="quizResult">
+        <div class="quiz-result-score" id="quizResultScore">—</div>
+        <div class="quiz-result-label" id="quizResultLabel">—</div>
+        <div class="quiz-result-btns">
+          <button class="quiz-retry-btn" id="quizRetryBtn">↻ Retry Quiz</button>
+          <button class="quiz-skip-btn" id="quizCloseBtn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="starred-section" id="starredSection">
+    <div class="starred-header" id="starredHeader">
+      <div class="starred-header-left">
+        <div class="starred-title">⭐ Starred Words</div>
+        <div class="starred-count" id="starredCount">0</div>
+      </div>
+      <span class="quiz-toggle-icon" id="starredToggleIcon">▾</span>
+    </div>
+    <div class="starred-body" id="starredBody">
+      <div class="starred-list" id="starredList"></div>
+
+      <div class="starred-quiz-wrap" id="starredQuizWrap">
+        <div class="starred-quiz-divider"></div>
+        <div class="sq-start-area" id="sqStartArea">
+          <div class="sq-desc" id="sqDesc">Star 5 or more words to unlock your personal quiz.</div>
+          <button class="quiz-start-btn" id="sqStartBtn" style="display:none;">⭐ Quiz My Starred Words</button>
+          <div class="sq-unlock-hint" id="sqUnlockHint">(<span id="sqStarredCount">0</span> / 5 starred so far)</div>
+        </div>
+        <div id="sqQuestionArea" style="display:none;">
+          <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="sqProgressFill"></div></div>
+          <div class="quiz-q-num" id="sqQNum">Question 1 / ?</div>
+          <div class="quiz-sentence" id="sqSentence">—</div>
+          <div class="quiz-choices" id="sqChoices"></div>
+          <div class="quiz-feedback" id="sqFeedback"></div>
+          <button class="quiz-next-btn" id="sqNextBtn">Next →</button>
+        </div>
+        <div class="quiz-result" id="sqResult" style="display:none;">
+          <div class="quiz-result-score" id="sqResultScore">—</div>
+          <div class="quiz-result-label" id="sqResultLabel">—</div>
+          <div class="quiz-result-btns">
+            <button class="quiz-retry-btn" id="sqRetryBtn">↻ Retry</button>
+            <button class="quiz-skip-btn" id="sqResetBtn">Reset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-author">Created by Daniel Wang (dwang055@gmail.com) for WordClarity · Words from standard English usage · For Educational Use · © 2026</div>
+    <div class="footer-quote">“The difference between the right word and the almost right word is like the difference between lightning and a lightning bug.”<br>Mark Twain (adapted)</div>
+  </footer>
+</div>
+
+<!-- HELP MODAL -->
+<div id="helpModal" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,.75); z-index: 9999; overflow-y: auto; padding: 20px;">
+  <div style="max-width: 600px; margin: 40px auto; background: var(--panel); border: 1px solid var(--s35); border-radius: 16px; padding: 28px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+      <h2 style="color: var(--good); font-size: 1.3rem;">📚 Help & Guides</h2>
+      <button onclick="closeHelpModal()" style="background: none; border: none; color: var(--muted); font-size: 1.5rem; cursor: pointer;">✕</button>
+    </div>
+
+    <div style="color: var(--text); font-size: 0.9rem; line-height: 1.8;">
+      <h3 style="color: var(--good); margin-top: 16px; margin-bottom: 8px;">📖 Three Learning Modes</h3>
+      <ul style="margin-left: 16px; list-style: none;">
+        <li><strong>Flashcard:</strong> Flip cards to reveal definitions. Click tabs to see both sentences.</li>
+        <li><strong>Quiz (Group):</strong> Two-part test: choose the word, then spell it. Auto-stars words you miss.</li>
+        <li><strong>Mastered Words:</strong> Quiz only your starred words (after ⭐ 5+ words).</li>
+      </ul>
+
+      <h3 style="color: var(--good); margin-top: 16px; margin-bottom: 8px;">⌨️ Keyboard Shortcuts</h3>
+      <ul style="margin-left: 16px; list-style: none; font-family: monospace; font-size: 0.85rem;">
+        <li><kbd style="background: var(--s35); padding: 2px 6px; border-radius: 3px;">←/→</kbd> Previous/Next word</li>
+        <li><kbd style="background: var(--s35); padding: 2px 6px; border-radius: 3px;">↑/↓</kbd> Previous/Next group</li>
+        <li><kbd style="background: var(--s35); padding: 2px 6px; border-radius: 3px;">S</kbd> Toggle star</li>
+        <li><kbd style="background: var(--s35); padding: 2px 6px; border-radius: 3px;">P</kbd> Pronounce word</li>
+        <li><kbd style="background: var(--s35); padding: 2px 6px; border-radius: 3px;">1/2</kbd> Switch sentence tab</li>
+      </ul>
+
+      <h3 style="color: var(--good); margin-top: 16px; margin-bottom: 8px;">💡 Study Tips</h3>
+      <ul style="margin-left: 16px; list-style: disc;">
+        <li>Use <strong>Flashcard mode</strong> to get familiar with words</li>
+        <li><strong>Star words</strong> you find tricky for targeted review</li>
+        <li>Read both <strong>sentences</strong> to see the word in different contexts</li>
+        <li>Use <strong>Pronunciation</strong> to practice speaking</li>
+        <li>Take the <strong>Group Quiz</strong> to test your knowledge</li>
+      </ul>
+
+      <h3 style="color: var(--good); margin-top: 16px; margin-bottom: 8px;">📊 Progress Tracking</h3>
+      <p>The "Mastered" counter tracks words you've successfully answered in quizzes. Your progress saves automatically.</p>
+    </div>
+
+    <button onclick="closeHelpModal()" style="width: 100%; margin-top: 20px; padding: 10px; background: var(--good); color: #061317; border: none; border-radius: 8px; font-weight: 700; cursor: pointer;">
+    </div>
+
+    <button onclick="closeHelpModal()" style="width: 100%; margin-top: 20px; padding: 10px; background: var(--good); color: #061317; border: none; border-radius: 8px; font-weight: 700; cursor: pointer;">Got it!</button>
+  </div>
+</div>
+
+<script>
+// ============================================================
+// PASTE YOUR COMPLETE VOCAB ARRAY HERE (ALL 100 WORDS)
+// ============================================================
+// ============================================================
+const BOOK_CONFIG = {
+  "title": "WordClarity: Commonly Confused Words, Grade 5",
+  "bookName": "Commonly Confused Words, Grade 5",
+  "author": "Compiled from Standard English Usage",
+  "year": "2026",
+  "tagline": "Master tricky word pairs with fun, clear examples."
+};
+const VOCAB = [
+  {
+    "word": "bare",
+    "pron": "ber",
+    "def_en": "uncovered or empty; to reveal (bare feet, bare walls, bare the truth)",
+    "def_zh": "裸露的，空的；揭露（赤脚，空墙，揭露真相）",
+    "quote_en": "The tree branches were bare in winter.",
+    "quote_zh": "冬天的树枝光秃秃的。",
+    "ex_en": "Bare means uncovered; bear is the animal or to carry – you walk with bare feet, but a bear can carry heavy logs.",
+    "ex_zh": "bare意思是裸露的；bear是熊或携带 – 你赤脚走路，但熊能搬运沉重的木头。",
+    "part_of_speech": "adj./v."
+  },
+  {
+    "word": "bear",
+    "pron": "ber",
+    "def_en": "a large furry animal; to carry or endure (polar bear, bear a load, can't bear the pain)",
+    "def_zh": "熊；忍受，携带（北极熊，承受重负，无法忍受疼痛）",
+    "quote_en": "A brown bear caught a fish in the river.",
+    "quote_zh": "一只棕熊在河里抓了一条鱼。",
+    "ex_en": "Bear can mean the animal or to tolerate; bare means naked – a bear can bear cold weather, but you should not bare your arms in a snowstorm.",
+    "ex_zh": "bear可以指动物或忍受；bare意思是裸露的 – 熊能忍受寒冷天气，但你不应在暴风雪中裸露手臂。",
+    "part_of_speech": "n./v."
+  },
+  {
+    "word": "lay",
+    "pron": "leɪ",
+    "def_en": "to put or place something down (lay the book, lay eggs, lay the table)",
+    "def_zh": "放置，下蛋（放书，下蛋，摆桌子）",
+    "quote_en": "Please lay the napkins next to the plates.",
+    "quote_zh": "请把餐巾放在盘子旁边。",
+    "ex_en": "Lay means to put something down (needs an object); lie means to recline (no object) – you lay your backpack on the floor, then you lie down on the bed.",
+    "ex_zh": "lay意思是放下某物（需要宾语）；lie意思是躺下（无宾语） – 你把背包放在地板上，然后你躺在床上。",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "lie",
+    "pron": "laɪ",
+    "def_en": "to recline or be in a flat position (lie down, lie on the grass)",
+    "def_zh": "躺，平卧（躺下，躺在草地上）",
+    "quote_en": "I want to lie on the couch and watch a movie.",
+    "quote_zh": "我想躺在沙发上看电影。",
+    "ex_en": "Lie (recline) does not take an object; lay (place) does – you lie in the sun, but you lay your towel on the sand.",
+    "ex_zh": "lie（躺）不带宾语；lay（放置）带宾语 – 你躺在阳光下，但你把毛巾铺在沙子上。",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "lone",
+    "pron": "loʊn",
+    "def_en": "alone; single (lone tree, lone survivor, lone wolf)",
+    "def_zh": "孤独的，单独的（孤树，唯一幸存者，独行侠）",
+    "quote_en": "A lone duck swam on the quiet pond.",
+    "quote_zh": "一只孤独的鸭子在安静的池塘里游着。",
+    "ex_en": "Lone means alone or single; loan means borrowed money – a lone hiker walked the trail, and he needed a loan to buy new boots.",
+    "ex_zh": "lone意思是独自或单个；loan意思是借来的钱 – 一个孤独的徒步者走在路上，他需要贷款买新靴子。",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "loan",
+    "pron": "loʊn",
+    "def_en": "borrowed money; to lend (bank loan, student loan, loan a book)",
+    "def_zh": "贷款；借出（银行贷款，学生贷款，借书）",
+    "quote_en": "She got a loan to buy a used car.",
+    "quote_zh": "她贷款买了一辆二手车。",
+    "ex_en": "Loan is money you borrow; lone means solitary – you take out a loan for a house, but a lone house stands on a hill.",
+    "ex_zh": "loan是你借的钱；lone意思是孤独的 – 你贷款买房，但一栋孤零零的房子立在山丘上。",
+    "part_of_speech": "n./v."
+  },
+  {
+    "word": "lose",
+    "pron": "luːz",
+    "def_en": "to misplace or fail to keep (lose keys, lose a game, lose weight)",
+    "def_zh": "丢失；输掉（丢钥匙，输掉比赛，减肥）",
+    "quote_en": "Don't lose your library book before you return it.",
+    "quote_zh": "别在归还前把图书馆的书弄丢了。",
+    "ex_en": "Lose means to misplace or fail to win; loose means not tight – if your shoelaces are loose, you might lose a shoe.",
+    "ex_zh": "lose意思是放错地方或失败；loose意思是不紧 – 如果你的鞋带松了，你可能会丢掉一只鞋。",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "loose",
+    "pron": "luːs",
+    "def_en": "not tight; free (loose tooth, loose change, loose clothing)",
+    "def_zh": "松的；自由的（松动的牙齿，零钱，宽松的衣服）",
+    "quote_en": "This screw is loose – tighten it with a screwdriver.",
+    "quote_zh": "这个螺丝松了 – 用螺丝刀拧紧它。",
+    "ex_en": "Loose describes something not fastened; lose means to misplace – a loose button might fall off, and then you will lose it.",
+    "ex_zh": "loose描述未固定的东西；lose意思是放错地方 – 松动的扣子可能会掉下来，然后你就会丢失它。",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "accept",
+    "pron": "əkˈsept",
+    "def_en": "to receive willingly; to say yes (accept a gift, accept an invitation)",
+    "def_zh": "接受（接受礼物，接受邀请）",
+    "quote_en": "I accept your apology – let's be friends again.",
+    "quote_zh": "我接受你的道歉 – 我们再做好朋友吧。",
+    "ex_en": "Accept means to receive; except means excluding – I accept all toppings on my pizza except mushrooms.",
+    "ex_zh": "accept意思是接收；except意思是不包括 – 我接受披萨上所有的配料，除了蘑菇。",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "except",
+    "pron": "ɪkˈsept",
+    "def_en": "not including; but (all except me, except on Sundays)",
+    "def_zh": "除了…之外（除了我之外，除了周日）",
+    "quote_en": "Everyone except Sam remembered to bring a pencil.",
+    "quote_zh": "除了萨姆，每个人都记得带铅笔了。",
+    "ex_en": "Except means excluding; accept means to take – please accept this prize, except if you don't want it.",
+    "ex_zh": "except意思是不包括；accept意思是接受 – 请接受这个奖品，除非你不想要。",
+    "part_of_speech": "prep./conj."
+  },
+  {
+    "word": "affect",
+    "pron": "əˈfekt",
+    "def_en": "to influence or change (affect mood, affect grades, affect the weather)",
+    "def_zh": "影响（影响情绪，影响成绩，影响天气）",
+    "quote_en": "Staying up late can affect how you feel the next day.",
+    "quote_zh": "熬夜会影响你第二天的感觉。",
+    "ex_en": "Affect is a verb meaning to influence; effect is a noun meaning the result – eating breakfast will affect your energy, and the effect is a better day.",
+    "ex_zh": "affect是动词，意思是影响；effect是名词，意思是结果 – 吃早餐会影响你的精力，其效果是更美好的一天。",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "effect",
+    "pron": "ɪˈfekt",
+    "def_en": "a result or outcome (cause and effect, side effect, positive effect)",
+    "def_zh": "效果，结果（因果关系，副作用，积极效果）",
+    "quote_en": "The effect of the medicine was that she felt better.",
+    "quote_zh": "这药的效果是她感觉好多了。",
+    "ex_en": "Effect as a noun is the outcome; affect as a verb is the action – the rain affected the picnic (changed it), and the effect was everyone got wet.",
+    "ex_zh": "effect作名词是结果；affect作动词是动作 – 雨影响了野餐（改变了它），结果是每个人都淋湿了。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "desert",
+    "pron": "ˈdezərt/ (dry land); /dɪˈzɜːrt/ (to abandon)",
+    "def_en": "dry, sandy land; to leave behind (Sahara Desert, desert a friend)",
+    "def_zh": "沙漠；抛弃（撒哈拉沙漠，抛弃朋友）",
+    "quote_en": "Camels can go a long time without water in the hot desert.",
+    "quote_zh": "骆驼在炎热的沙漠里可以很久不喝水。",
+    "ex_en": "Desert (dry land) and desert (abandon) sound different; dessert is sweet food – do not desert your friend in the desert, but share dessert after.",
+    "ex_zh": "desert（干旱土地）和desert（抛弃）发音不同；dessert是甜食 – 不要在沙漠里抛弃朋友，但之后可以分享甜点。",
+    "part_of_speech": "n./v."
+  },
+  {
+    "word": "dessert",
+    "pron": "dɪˈzɜːrt",
+    "def_en": "sweet food eaten after a meal (chocolate dessert, dessert menu)",
+    "def_zh": "甜点（巧克力甜点，甜点菜单）",
+    "quote_en": "For dessert, we had apple pie and ice cream.",
+    "quote_zh": "我们吃了苹果派和冰淇淋作为甜点。",
+    "ex_en": "Dessert has two S’s (think strawberry shortcake); desert has one S – you want dessert after dinner, but a desert is hot and sandy.",
+    "ex_zh": "dessert有两个S（想想草莓酥饼）；desert有一个S – 你饭后想吃甜点，但沙漠又热又多沙。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "farther",
+    "pron": "ˈfɑːrðər",
+    "def_en": "greater physical distance (run farther, farther down the road)",
+    "def_zh": "更远（物理距离）（跑得更远，沿路更远处）",
+    "quote_en": "The school is farther than the park – let's ride our bikes.",
+    "quote_zh": "学校比公园远 – 我们骑自行车去吧。",
+    "ex_en": "Farther is for physical distance; further is for metaphorical or extra – we need to walk farther to reach the lake, then further discuss our plans.",
+    "ex_zh": "farther用于物理距离；further用于比喻或额外的 – 我们需要走更远的路到达湖边，然后进一步讨论我们的计划。",
+    "part_of_speech": "adv./adj."
+  },
+  {
+    "word": "further",
+    "pron": "ˈfɜːrðər",
+    "def_en": "additional; to a greater degree; to advance (further questions, further your career)",
+    "def_zh": "进一步（的）；促进（进一步的问题，推进事业）",
+    "quote_en": "If you have further questions, please raise your hand.",
+    "quote_zh": "如果你有进一步的问题，请举手。",
+    "ex_en": "Further means extra or to advance; farther means more distant in space – I have no further comments, but the store is farther away.",
+    "ex_zh": "further意思是额外的或推进；farther意思是空间上更远 – 我没有进一步的评论，但商店在更远的地方。",
+    "part_of_speech": "adv./adj./v."
+  },
+  {
+    "word": "adopt",
+    "pron": "əˈdɑːpt",
+    "def_en": "to take as one's own (adopt a pet, adopt a child, adopt a new idea)",
+    "def_zh": "收养；采用（收养宠物，收养孩子，采用新想法）",
+    "quote_en": "Our family decided to adopt a kitten from the shelter.",
+    "quote_zh": "我们家决定从收容所收养一只小猫。",
+    "ex_en": "Adopt means to take in and use; adapt means to change to fit – you can adopt a new rule, but you must adapt it to your classroom.",
+    "ex_zh": "adopt意思是接收并使用；adapt意思是为适应而改变 – 你可以采用一条新规则，但必须使其适应你的课堂。",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "adapt",
+    "pron": "əˈdæpt",
+    "def_en": "to change to fit new conditions (adapt to cold weather, adapt a book into a movie)",
+    "def_zh": "适应；改编（适应寒冷天气，把书改编成电影）",
+    "quote_en": "Fish adapt to living in water with their gills.",
+    "quote_zh": "鱼用鳃适应在水里生活。",
+    "ex_en": "Adapt is to adjust; adopt is to take as your own – you adapt your schedule for a new class, and you might adopt a new backpack.",
+    "ex_zh": "adapt是调整；adopt是接纳 – 你为新课程调整日程，并且可能买一个新书包。",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "capital",
+    "pron": "ˈkæpɪtl",
+    "def_en": "city where the government is; money; excellent (state capital, capital letter, capital idea)",
+    "def_zh": "首都；资本；大写字母（州首府，大写字母，好主意）",
+    "quote_en": "The capital of France is Paris.",
+    "quote_zh": "法国的首都是巴黎。",
+    "ex_en": "Capital refers to a city, money, or uppercase letter; capitol is a building – the capital city has a capitol building where lawmakers meet.",
+    "ex_zh": "capital指城市、资金或大写字母；capitol是建筑物 – 首都城市有立法者开会的国会大厦。",
+    "part_of_speech": "n./adj."
+  },
+  {
+    "word": "capitol",
+    "pron": "ˈkæpɪtl",
+    "def_en": "a government building (U.S. Capitol, state capitol)",
+    "def_zh": "国会大厦（美国国会大厦，州议会大厦）",
+    "quote_en": "We toured the state capitol and saw the governor's office.",
+    "quote_zh": "我们参观了州议会大厦，看到了州长办公室。",
+    "ex_en": "Capitol is the building; capital is the city or wealth – the capital of Texas is Austin, and the capitol dome is very tall.",
+    "ex_zh": "capitol是建筑物；capital是城市或资金 – 德克萨斯州的首府是奥斯汀，国会大厦的圆顶非常高。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "chord",
+    "pron": "kɔːrd",
+    "def_en": "three or more musical notes played together (guitar chord, C chord, strike a chord)",
+    "def_zh": "和弦（吉他和弦，C和弦，触动心弦）",
+    "quote_en": "He played a happy chord on the piano.",
+    "quote_zh": "他在钢琴上弹了一个快乐的和弦。",
+    "ex_en": "Chord is musical; cord is string or rope – you play a G chord on guitar, but you tie a package with a cord.",
+    "ex_zh": "chord是音乐的；cord是细绳或绳索 – 你在吉他上弹G和弦，但用绳子捆包裹。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "cord",
+    "pron": "kɔːrd",
+    "def_en": "thin string or wire (electrical cord, phone cord, spinal cord)",
+    "def_zh": "细绳，电线（电源线，电话线，脊髓）",
+    "quote_en": "The lamp's cord was too short to reach the outlet.",
+    "quote_zh": "灯的电源线太短够不到插座。",
+    "ex_en": "Cord is a rope or wire; chord is music – an extension cord can help, but a major chord sounds happy.",
+    "ex_zh": "cord是绳子或电线；chord是音乐 – 延长线可以帮忙，但大和弦听起来快乐。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "envy",
+    "pron": "ˈenvi",
+    "def_en": "wanting what someone else has (green with envy, envy her talent)",
+    "def_zh": "嫉妒，羡慕（眼红，羡慕她的才华）",
+    "quote_en": "I felt envy when I saw my friend's new video game.",
+    "quote_zh": "看到朋友的新电子游戏时我感到羡慕。",
+    "ex_en": "Envy is wanting what another has; jealousy is fear of losing what you have – you envy your friend's new bike, but you feel jealousy if someone rides it.",
+    "ex_zh": "envy是想要别人拥有的东西；jealousy是害怕失去自己所拥有的 – 你羡慕朋友的新自行车，但如果有人骑它你会感到嫉妒。",
+    "part_of_speech": "n./v."
+  },
+  {
+    "word": "jealousy",
+    "pron": "ˈdʒeləsi",
+    "def_en": "fear of losing something to a rival (jealousy in friendship, professional jealousy)",
+    "def_zh": "妒忌，吃醋（友谊中的妒忌，职业嫉妒）",
+    "quote_en": "His jealousy made him upset when his sister got a bigger piece of cake.",
+    "quote_zh": "当妹妹得到更大一块蛋糕时，他的嫉妒心让他很不高兴。",
+    "ex_en": "Jealousy involves a rival; envy involves a desire – a sibling might feel jealousy if parents favor another, but envy when a classmate gets a new gadget.",
+    "ex_zh": "jealousy涉及对手；envy涉及渴望 – 如果父母偏爱另一个孩子，兄弟姐妹可能感到嫉妒，但同学得到新 gadget 时感到羡慕。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "flair",
+    "pron": "fler",
+    "def_en": "natural talent or style (artistic flair, dramatic flair, a flair for cooking)",
+    "def_zh": "天赋，风格（艺术天赋，戏剧风格，烹饪天赋）",
+    "quote_en": "She decorated her room with creative flair.",
+    "quote_zh": "她以创造性的风格装饰了她的房间。",
+    "ex_en": "Flair is style or talent; flare is a burst of light or to widen – a dancer has flair, but a match produces a flare of light.",
+    "ex_zh": "flair是风格或天赋；flare是光的爆发或变宽 – 舞者有天赋，但火柴产生闪光。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "flare",
+    "pron": "fler",
+    "def_en": "sudden flame or burst; to widen (solar flare, flare nostrils, flare up)",
+    "def_zh": "闪光，爆发；张开（太阳耀斑，张大鼻孔，突然发怒）",
+    "quote_en": "The signal flare lit up the dark sky.",
+    "quote_zh": "信号弹照亮了黑暗的天空。",
+    "ex_en": "Flare is a bright light or to spread out; flair is talent – a flare gun sends up a flare, but a chef has a flair for spices.",
+    "ex_zh": "flare是亮光或展开；flair是天赋 – 信号枪发射信号弹，但厨师有使用香料的天赋。",
+    "part_of_speech": "n./v."
+  },
+  {
+    "word": "manner",
+    "pron": "ˈmænər",
+    "def_en": "way of doing something; polite behavior (good manners, in a similar manner, table manners)",
+    "def_zh": "方式；举止（礼貌的举止，以类似的方式，餐桌礼仪）",
+    "quote_en": "Please speak in a polite manner to your teacher.",
+    "quote_zh": "请以礼貌的方式对老师说话。",
+    "ex_en": "Manner is how you act or a way; manor is a large house – your table manners are important when eating at a manor.",
+    "ex_zh": "manner是你行事的方式或方法；manor是大房子 – 在庄园里用餐时餐桌礼仪很重要。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "manor",
+    "pron": "ˈmænər",
+    "def_en": "a large house with land (country manor, manor house)",
+    "def_zh": "庄园（乡村庄园，庄园宅邸）",
+    "quote_en": "The old manor has a big garden and a lake.",
+    "quote_zh": "这座古老的庄园有一个大花园和一个湖泊。",
+    "ex_en": "Manor is a mansion; manner is behavior – the lord of the manor expects good manners from guests.",
+    "ex_zh": "manor是豪宅；manner是行为 – 庄园的主人希望客人有礼貌的举止。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "mantle",
+    "pron": "ˈmæntl",
+    "def_en": "a cloak; a layer; responsibilities (took the mantle, earth's mantle)",
+    "def_zh": "斗篷；地幔；职责（接过衣钵，地幔）",
+    "quote_en": "The superhero passed his mantle to a younger hero.",
+    "quote_zh": "超级英雄把他的衣钵传给了一个更年轻的英雄。",
+    "ex_en": "Mantle is a cloak or role; mantel is the shelf above a fireplace – she placed a clock on the mantel and draped a mantle over her shoulders.",
+    "ex_zh": "mantle是斗篷或角色；mantel是壁炉架 – 她把钟放在壁炉架上，把斗篷披在肩上。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "mantel",
+    "pron": "ˈmæntl",
+    "def_en": "the shelf above a fireplace (mantel clock, decorated mantel)",
+    "def_zh": "壁炉架（壁炉架上的钟，装饰过的壁炉架）",
+    "quote_en": "We hung stockings from the mantel on Christmas Eve.",
+    "quote_zh": "圣诞夜我们把长袜挂在壁炉架上。",
+    "ex_en": "Mantel is the shelf; mantle is the cloak or layer – above the fireplace on the mantel, a small statue wore a velvet mantle.",
+    "ex_zh": "mantel是架子；mantle是斗篷或层 – 壁炉上方的架子上，一个小雕像穿着天鹅绒斗篷。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "pore",
+    "pron": "pɔːr",
+    "def_en": "tiny skin opening; to study closely (pores of skin, pore over a book)",
+    "def_zh": "毛孔；仔细研究（皮肤毛孔，钻研一本书）",
+    "quote_en": "She pored over her homework until it was perfect.",
+    "quote_zh": "她仔细研究作业直到完美。",
+    "ex_en": "Pore as a verb means to study intently; pour means to flow liquid – you pore over a textbook, but you pour a glass of milk.",
+    "ex_zh": "pore作动词意思是专心研读；pour意思是倾倒液体 – 你钻研教科书，但倒一杯牛奶。",
+    "part_of_speech": "n./v."
+  },
+  {
+    "word": "pour",
+    "pron": "pɔːr",
+    "def_en": "to flow or cause to flow (pour water, pour juice, rain pours)",
+    "def_zh": "倾倒，倾泻（倒水，倒果汁，大雨倾盆）",
+    "quote_en": "Please pour the milk into my cereal bowl.",
+    "quote_zh": "请把牛奶倒进我的麦片碗里。",
+    "ex_en": "Pour is about liquids; pore is about studying – when rain pours outside, you might pore over a comic book inside.",
+    "ex_zh": "pour是关于液体的；pore是关于研读 – 外面下大雨时，你可能会在屋里专心看漫画书。",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "principal",
+    "pron": "ˈprɪnsəpəl",
+    "def_en": "head of a school; main (school principal, principal reason)",
+    "def_zh": "校长；主要的（学校校长，主要原因）",
+    "quote_en": "The principal announced a snow day on the loudspeaker.",
+    "quote_zh": "校长通过广播宣布放雪假。",
+    "ex_en": "Principal can mean the school leader or main thing; principle is a fundamental rule – the principal of the school believes in the principle of honesty.",
+    "ex_zh": "principal可以指学校领导或主要事物；principle是基本原则 – 学校的校长信奉诚实的原则。",
+    "part_of_speech": "n./adj."
+  },
+  {
+    "word": "principle",
+    "pron": "ˈprɪnsəpəl",
+    "def_en": "a fundamental truth or rule (moral principles, scientific principle)",
+    "def_zh": "原则，原理（道德原则，科学原理）",
+    "quote_en": "One important principle is to treat others the way you want to be treated.",
+    "quote_zh": "一个重要原则是己所不欲，勿施于人。",
+    "ex_en": "Principle is a rule or belief; principal is the school boss or main – a person of principle will tell the truth, even to the principal.",
+    "ex_zh": "principle是规则或信念；principal是学校领导或主要的 – 一个有原则的人会说实话，即使对校长也一样。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "stationary",
+    "pron": "ˈsteɪʃəneri",
+    "def_en": "not moving (stationary car, stationary bike, stationary train)",
+    "def_zh": "静止的，不动的（静止的汽车，固定自行车，静止的火车）",
+    "quote_en": "The bus remained stationary at the red light.",
+    "quote_zh": "公交车在红灯前停着不动。",
+    "ex_en": "Stationary means still; stationery means paper and pens – you write on stationery with a pen, but a stationary object does not move.",
+    "ex_zh": "stationary意思是静止的；stationery意思是文具 – 你用笔在信纸上写字，但静止的物体不移动。",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "stationery",
+    "pron": "ˈsteɪʃəneri",
+    "def_en": "writing materials (paper, envelopes, notepaper)",
+    "def_zh": "文具（纸，信封，信纸）",
+    "quote_en": "I bought new stationery to write thank-you notes.",
+    "quote_zh": "我买了新文具来写感谢卡。",
+    "ex_en": "Stationery has an ‘e’ like envelope; stationary has an ‘a’ like ‘at rest’ – you use stationery to write letters, and stay stationary while writing.",
+    "ex_zh": "stationery中有‘e’像envelope；stationary中有‘a’像‘at rest’ – 你用文具写信，写信时保持不动。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "troop",
+    "pron": "truːp",
+    "def_en": "group of soldiers or people; to march (troops on parade, a troop of scouts)",
+    "def_zh": "部队，人群；列队行进（阅兵部队，一队童子军）",
+    "quote_en": "A troop of hikers walked up the mountain trail.",
+    "quote_zh": "一队徒步者走在山路上。",
+    "ex_en": "Troop is a group; troupe is a group of performers – a troop of soldiers marched, and a troupe of dancers performed after.",
+    "ex_zh": "troop是一群人；troupe是一群表演者 – 一队士兵行进，然后一队舞者表演。",
+    "part_of_speech": "n./v."
+  },
+  {
+    "word": "troupe",
+    "pron": "truːp",
+    "def_en": "a group of actors, dancers, or circus performers (dance troupe, theater troupe)",
+    "def_zh": "剧团，歌舞团（舞蹈团，剧团）",
+    "quote_en": "The circus troupe included clowns and acrobats.",
+    "quote_zh": "马戏团包括小丑和杂技演员。",
+    "ex_en": "Troupe is for entertainers; troop is for soldiers or scouts – a ballet troupe practices daily, while a troop of boy scouts goes camping.",
+    "ex_zh": "troupe用于演艺人员；troop用于士兵或童子军 – 芭蕾舞团每天练习，而一队童子军去露营。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "bridal",
+    "pron": "ˈbraɪdl",
+    "def_en": "related to a wedding or bride (bridal gown, bridal shower, bridal party)",
+    "def_zh": "婚礼的，新娘的（婚纱，新娘送礼会，婚礼队伍）",
+    "quote_en": "She wore a beautiful white bridal dress.",
+    "quote_zh": "她穿了一件美丽的白色婚纱。",
+    "ex_en": "Bridal is for weddings; bridle is horse equipment – the bridal party includes the bride, and a bridle is used to steer a horse.",
+    "ex_zh": "bridal用于婚礼；bridle是马具 – 婚礼队伍包括新娘，马勒用来驾驭马。",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "bridle",
+    "pron": "ˈbraɪdl",
+    "def_en": "horse headgear; to restrain (put a bridle on, bridle your anger)",
+    "def_zh": "马勒；抑制（套上马勒，控制怒气）",
+    "quote_en": "The rider adjusted the bridle before getting on the horse.",
+    "quote_zh": "骑手上马前调整了马勒。",
+    "ex_en": "Bridle is for horses; bridal is for weddings – you put a bridle on a horse, but a bridal veil on the bride.",
+    "ex_zh": "bridle用于马；bridal用于婚礼 – 你给马套上马勒，但给新娘戴上婚纱头纱。",
+    "part_of_speech": "n./v."
+  },
+  {
+    "word": "allowed",
+    "pron": "əˈlaʊd",
+    "def_en": "permitted (allowed to go, allowed to speak, allowed in)",
+    "def_zh": "允许（允许去，允许说话，允许进入）",
+    "quote_en": "You are allowed to bring one snack to the movie theater.",
+    "quote_zh": "你允许带一份零食进电影院。",
+    "ex_en": "Allowed means permitted; aloud means spoken out loud – you are allowed to read aloud in class, but not to shout.",
+    "ex_zh": "allowed意思是得到许可；aloud意思是出声地 – 你允许在课堂上大声朗读，但不能喊叫。",
+    "part_of_speech": "v. (past)"
+  },
+  {
+    "word": "aloud",
+    "pron": "əˈlaʊd",
+    "def_en": "using the voice; not silently (read aloud, laugh aloud, think aloud)",
+    "def_zh": "出声地（朗读，大声笑，自言自语）",
+    "quote_en": "Please read the poem aloud so everyone can hear.",
+    "quote_zh": "请大声朗读这首诗，让每个人都能听到。",
+    "ex_en": "Aloud is spoken; allowed is permitted – the teacher allowed students to whisper aloud during group work.",
+    "ex_zh": "aloud是出声的；allowed是允许的 – 老师允许学生在小组工作时轻声说话。",
+    "part_of_speech": "adverb"
+  },
+  {
+    "word": "deer",
+    "pron": "dɪr",
+    "def_en": "a hoofed animal with antlers (white-tailed deer, deer family)",
+    "def_zh": "鹿（白尾鹿，鹿科）",
+    "quote_en": "A deer and her fawn ate grass in the field.",
+    "quote_zh": "一只母鹿和她的小鹿在田野里吃草。",
+    "ex_en": "Deer is the animal; dear means beloved or expensive – my dear friend, please be careful of the deer crossing the road.",
+    "ex_zh": "deer是动物；dear意思是亲爱的或昂贵的 – 我亲爱的朋友，请小心过马路的鹿。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "dear",
+    "pron": "dɪr",
+    "def_en": "beloved; expensive; a loved one (dear friend, oh dear, dear heart)",
+    "def_zh": "亲爱的；昂贵的；心爱的人（亲爱的朋友，哦天哪，心肝宝贝）",
+    "quote_en": "That bicycle is too dear – I cannot afford it.",
+    "quote_zh": "那辆自行车太贵了 – 我买不起。",
+    "ex_en": "Dear is affectionate or costly; deer is an animal – a dear grandmother might feed the deer in her backyard.",
+    "ex_zh": "dear是亲切的或昂贵的；deer是动物 – 亲爱的祖母可能会喂后院的鹿。",
+    "part_of_speech": "adj./n."
+  },
+  {
+    "word": "peak",
+    "pron": "piːk",
+    "def_en": "highest point (mountain peak, peak performance, peak hour)",
+    "def_zh": "顶峰，最高点（山顶，巅峰表现，高峰时段）",
+    "quote_en": "We reached the peak of the mountain just before noon.",
+    "quote_zh": "我们正好在中午前到达了山顶。",
+    "ex_en": "Peak is the top; peek is a quick look; pique is irritation or curiosity – you peek at the peak, and then your curiosity is piqued.",
+    "ex_zh": "peak是顶部；peek是偷看；pique是恼怒或好奇心 – 你偷看山顶，然后你的好奇心被激起了。",
+    "part_of_speech": "n./v./adj."
+  },
+  {
+    "word": "peek",
+    "pron": "piːk",
+    "def_en": "a quick or secret look (take a peek, peek inside, sneak a peek)",
+    "def_zh": "偷看，一瞥（偷看一眼，往里看，偷偷看一眼）",
+    "quote_en": "Can I take a peek at your drawing before it's finished?",
+    "quote_zh": "我能在你的画完成之前偷看一眼吗？",
+    "ex_en": "Peek is a quick look; peak is the top; pique means to annoy or interest – a quick peek at the map showed the peak was near, which piqued our excitement.",
+    "ex_zh": "peek是快速一看；peak是顶部；pique意思是惹恼或引起兴趣 – 快速看一眼地图显示山顶很近，这激起了我们的兴奋。",
+    "part_of_speech": "v./n."
+  },
+  {
+    "word": "pique",
+    "pron": "piːk",
+    "def_en": "annoyance or to arouse curiosity (in a fit of pique, pique interest)",
+    "def_zh": "恼怒；激起（一阵恼怒，激起兴趣）",
+    "quote_en": "The mystery novel piqued my interest from the first page.",
+    "quote_zh": "这本悬疑小说从第一页就激起了我的兴趣。",
+    "ex_en": "Pique can mean annoyance or to stimulate; peak is the top; peek is a glance – the puzzle piqued my curiosity, so I took a peek at the answer.",
+    "ex_zh": "pique可以指恼怒或刺激；peak是顶部；peek是一瞥 – 这个谜题激起了我的好奇心，所以我偷看了一眼答案。",
+    "part_of_speech": "n./v."
+  },
+  {
+    "word": "especially",
+    "pron": "ɪˈspeʃəli",
+    "def_en": "particularly; above all (especially good, especially for kids, especially on hot days)",
+    "def_zh": "尤其，特别（特别好，特别适合孩子，尤其在热天）",
+    "quote_en": "I like all fruits, especially strawberries.",
+    "quote_zh": "我喜欢所有水果，尤其是草莓。",
+    "ex_en": "Especially means particularly; specially means for a specific purpose – the cake was especially delicious, and it was specially made for my birthday.",
+    "ex_zh": "especially意思是尤其；specially意思是为了特定目的 – 蛋糕特别好吃，而且是专门为我生日做的。",
+    "part_of_speech": "adverb"
+  },
+  {
+    "word": "specially",
+    "pron": "ˈspeʃəli",
+    "def_en": "for a particular purpose (specially designed, specially made, specially trained)",
+    "def_zh": "专门地，特意（专门设计，特制，专门训练）",
+    "quote_en": "This ramp was specially built for wheelchairs.",
+    "quote_zh": "这个坡道是为轮椅专门建造的。",
+    "ex_en": "Specially emphasizes a custom purpose; especially emphasizes exception – this tool is specially designed for lefties, especially those with small hands.",
+    "ex_zh": "specially强调特定目的；especially强调例外 – 这个工具是专门为左撇子设计的，尤其是那些手小的。",
+    "part_of_speech": "adverb"
+  },
+  {
+    "word": "gig",
+    "pron": "ɡɪɡ",
+    "def_en": "a live music performance; a temporary job (jazz gig, band gig, freelance gig)",
+    "def_zh": "现场演出；临时工作（爵士乐演出，乐队演出，自由职业活儿）",
+    "quote_en": "My cousin's band has a gig at the coffee shop on Saturday.",
+    "quote_zh": "我表哥的乐队周六在咖啡馆有一场演出。",
+    "ex_en": "Gig is a musical performance or short job; jig is a fast dance or a tool – the band played a gig, then the crowd danced a jig.",
+    "ex_zh": "gig是音乐表演或短期工作；jig是快舞或工具 – 乐队演出一场，然后观众跳了吉格舞。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "jig",
+    "pron": "dʒɪɡ",
+    "def_en": "a lively dance; a tool (Irish jig, drill jig, dance a jig)",
+    "def_zh": "吉格舞；夹具（爱尔兰吉格舞，钻模，跳吉格舞）",
+    "quote_en": "The dancers performed a happy jig at the festival.",
+    "quote_zh": "舞者在节日上表演了欢快的吉格舞。",
+    "ex_en": "Jig is a dance or a guiding tool; gig is a concert – after the fiddler's gig, everyone did a joyful jig.",
+    "ex_zh": "jig是舞蹈或导向工具；gig是音乐会 – 小提琴手的演出结束后，每个人都跳起了快乐的吉格舞。",
+    "part_of_speech": "n./v."
+  },
+  {
+    "word": "healthful",
+    "pron": "ˈhelθfəl",
+    "def_en": "good for your health (healthful food, healthful habits, healthful choice)",
+    "def_zh": "有益健康的（健康食品，有益健康的习惯，健康的选择）",
+    "quote_en": "Eating vegetables is a healthful habit.",
+    "quote_zh": "吃蔬菜是有益健康的习惯。",
+    "ex_en": "Healthful describes things that promote health; healthy describes a person who has good health – a healthful diet helps you stay healthy.",
+    "ex_zh": "healthful描述促进健康的事物；healthy描述拥有良好健康的人 – 有益健康的饮食帮助你保持健康。",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "healthy",
+    "pron": "ˈhelθi",
+    "def_en": "in good health; showing good health (healthy child, healthy appetite, healthy teeth)",
+    "def_zh": "健康的（健康的孩子，好胃口，健康的牙齿）",
+    "quote_en": "My dog is healthy because we walk him every day.",
+    "quote_zh": "我的狗很健康，因为我们每天遛它。",
+    "ex_en": "Healthy refers to a person's state; healthful refers to the effect – a healthy person eats healthful foods like apples and spinach.",
+    "ex_zh": "healthy指人的状态；healthful指效果 – 一个健康的人吃有益健康的食物，如苹果和菠菜。",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "plain",
+    "pron": "pleɪn",
+    "def_en": "simple; clear; flat land (plain yogurt, plain view, great plains)",
+    "def_zh": "简单的；清晰的；平原（原味酸奶，清晰可见，大平原）",
+    "quote_en": "Write your answer on plain white paper, not lined paper.",
+    "quote_zh": "把你的答案写在普通的白纸上，不要用横格纸。",
+    "ex_en": "Plain can mean simple, clear, or flat land; plane can mean an airplane, a tool, or a flat surface – a plane flew over the plain, and the view was plain to see.",
+    "ex_zh": "plain可以指简单、清晰或平原；plane可以指飞机、工具或平面 – 一架飞机飞过平原，景色清晰可见。",
+    "part_of_speech": "adj./n."
+  },
+  {
+    "word": "plane",
+    "pron": "pleɪn",
+    "def_en": "an airplane; a flat surface; to smooth (passenger plane, inclined plane, plane wood)",
+    "def_zh": "飞机；平面；刨平（客机，斜面，刨木头）",
+    "quote_en": "The plane took off and flew high above the clouds.",
+    "quote_zh": "飞机起飞了，在云层上方高高飞翔。",
+    "ex_en": "Plane is an aircraft or flat surface; plain is simple or grassland – the carpenter used a plane to smooth the plain wooden board.",
+    "ex_zh": "plane是飞机或平面；plain是简单或草原 – 木匠用刨子刨平普通的木板。",
+    "part_of_speech": "n./v."
+  },
+  {
+    "word": "vain",
+    "pron": "veɪn",
+    "def_en": "having too much pride; useless (vain attempt, vain person, in vain)",
+    "def_zh": "虚荣的；徒劳的（徒劳的尝试，虚荣的人，白费力气）",
+    "quote_en": "He is so vain that he looks in every mirror he passes.",
+    "quote_zh": "他非常虚荣，路过每个镜子都要照一照。",
+    "ex_en": "Vain means conceited or futile; vein is a blood vessel; vane is a weather device – in a vain attempt to look cool, he ignored the vein on his forehead and the wind vane outside.",
+    "ex_zh": "vain意思是自负或徒劳；vein是血管；vane是风向标 – 为了耍酷的徒劳尝试中，他忽略了自己额头的血管和外面的风向标。",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "vein",
+    "pron": "veɪn",
+    "def_en": "blood vessel; a style or streak (blue vein, vein of gold, in the same vein)",
+    "def_zh": "静脉；风格，矿脉（蓝色静脉，金矿脉，同样风格）",
+    "quote_en": "The nurse found a vein in his arm to take a blood sample.",
+    "quote_zh": "护士在他手臂上找到静脉抽血。",
+    "ex_en": "Vein carries blood; vain is prideful or useless; vane points wind – a vain poet wrote about the vein of gold in the mountain, while a wind vane spun.",
+    "ex_zh": "vein输送血液；vain是自负或无用的；vane指示风向 – 一个虚荣的诗人写到山里的金矿脉，而风向标在旋转。",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "vane",
+    "pron": "veɪn",
+    "def_en": "a device that shows wind direction (weather vane, wind vane, rooster vane)",
+    "def_zh": "风向标（气象风向标，风标，公鸡风向标）",
+    "quote_en": "The rooster-shaped vane spun around in the strong wind.",
+    "quote_zh": "公鸡形状的风向标在强风中旋转。",
+    "ex_en": "Vane shows wind; vain is prideful; vein is blood vessel – the weather vane on the barn spun, but the vain rooster ignored it.",
+    "ex_zh": "vane指示风向；vain是虚荣；vein是血管 – 谷仓上的风向标旋转，但虚荣的公鸡忽略了它。",
+    "part_of_speech": "noun"
+  }
+];
+
+const SYNAN = JSON.parse(decodeURIComponent(escape(atob("eyJiYXJlIjp7InN5biI6WyJuYWtlZCIsInVuY292ZXJlZCIsImVtcHR5IiwicGxhaW4iXSwiYW50IjpbImNvdmVyZWQiLCJjbG90aGVkIl19LCJiZWFyIjp7InN5biI6WyJjYXJyeSIsImVuZHVyZSIsInRvbGVyYXRlIiwicHJvZHVjZSIsImFuaW1hbCJdLCJhbnQiOlsiYXZvaWQiLCJkcm9wIl19LCJsYXkiOnsic3luIjpbInBsYWNlIiwicHV0Iiwic2V0IGRvd24iLCJhcnJhbmdlIl0sImFudCI6WyJsaWZ0IiwicmVtb3ZlIl19LCJsaWUiOnsic3luIjpbInJlY2xpbmUiLCJyZXN0Iiwic3ByYXdsIiwiYmUgcHJvbmUiXSwiYW50IjpbInN0YW5kIiwicmlzZSJdfSwibG9uZSI6eyJzeW4iOlsic29saXRhcnkiLCJhbG9uZSIsInNpbmdsZSIsImlzb2xhdGVkIl0sImFudCI6WyJ0b2dldGhlciIsImFjY29tcGFuaWVkIl19LCJsb2FuIjp7InN5biI6WyJsZW5kIiwiYWR2YW5jZSIsImNyZWRpdCIsImJvcnJvd2VkIG1vbmV5Il0sImFudCI6WyJib3Jyb3ciLCJyZXBheSJdfSwibG9zZSI6eyJzeW4iOlsibWlzcGxhY2UiLCJkcm9wIiwiZmFpbCB0byBrZWVwIiwic3VmZmVyIGxvc3MiXSwiYW50IjpbImZpbmQiLCJ3aW4iLCJrZWVwIl19LCJsb29zZSI6eyJzeW4iOlsic2xhY2siLCJub3QgdGlnaHQiLCJmcmVlIiwidW5hdHRhY2hlZCJdLCJhbnQiOlsidGlnaHQiLCJzZWN1cmUiLCJmYXN0ZW5lZCJdfSwiYWNjZXB0Ijp7InN5biI6WyJyZWNlaXZlIiwiYWdyZWUgdG8iLCJ0YWtlIiwiYXBwcm92ZSJdLCJhbnQiOlsicmVmdXNlIiwicmVqZWN0IiwiZGVjbGluZSJdfSwiZXhjZXB0Ijp7InN5biI6WyJleGNsdWRpbmciLCJidXQiLCJvdGhlciB0aGFuIiwic2F2ZSJdLCJhbnQiOlsiaW5jbHVkaW5nIiwicGx1cyJdfSwiYWZmZWN0Ijp7InN5biI6WyJpbmZsdWVuY2UiLCJjaGFuZ2UiLCJpbXBhY3QiLCJhbHRlciJdLCJhbnQiOlsibm90IGFmZmVjdCIsImxlYXZlIHVuY2hhbmdlZCJdfSwiZWZmZWN0Ijp7InN5biI6WyJyZXN1bHQiLCJjb25zZXF1ZW5jZSIsIm91dGNvbWUiLCJpbXBhY3QiXSwiYW50IjpbImNhdXNlIiwib3JpZ2luIl19LCJkZXNlcnQiOnsic3luIjpbImFiYW5kb24iLCJsZWF2ZSIsImRyeSBsYW5kIiwid2FzdGVsYW5kIl0sImFudCI6WyJzdGF5IiwiY2xhaW0iXX0sImRlc3NlcnQiOnsic3luIjpbInN3ZWV0IGNvdXJzZSIsInB1ZGRpbmciLCJjYWtlIiwiaWNlIGNyZWFtIl0sImFudCI6WyJhcHBldGl6ZXIiLCJtYWluIGNvdXJzZSJdfSwiZmFydGhlciI6eyJzeW4iOlsibW9yZSBkaXN0YW50IiwiZnVydGhlciBpbiBzcGFjZSJdLCJhbnQiOlsiY2xvc2VyIiwibmVhcmVyIl19LCJmdXJ0aGVyIjp7InN5biI6WyJhZGRpdGlvbmFsIiwibW9yZSIsImFkdmFuY2UiLCJwcm9tb3RlIl0sImFudCI6WyJsZXNzIiwiaGluZGVyIl19LCJhZG9wdCI6eyJzeW4iOlsidGFrZSBpbiIsImVtYnJhY2UiLCJjaG9vc2UiLCJhc3N1bWUiXSwiYW50IjpbImFiYW5kb24iLCJyZWplY3QiXX0sImFkYXB0Ijp7InN5biI6WyJhZGp1c3QiLCJtb2RpZnkiLCJhY2NvbW1vZGF0ZSIsImNvbmZvcm0iXSwiYW50IjpbInJlbWFpbiB1bmNoYW5nZWQiLCJyZXNpc3QiXX0sImNhcGl0YWwiOnsic3luIjpbImNpdHkiLCJ3ZWFsdGgiLCJ1cHBlcmNhc2UiLCJwcmltYXJ5Il0sImFudCI6WyJydXJhbCIsImxvd2VyY2FzZSJdfSwiY2FwaXRvbCI6eyJzeW4iOlsiZ292ZXJubWVudCBidWlsZGluZyIsImxlZ2lzbGF0aXZlIGhhbGwiXSwiYW50IjpbXX0sImNob3JkIjp7InN5biI6WyJtdXNpY2FsIG5vdGVzIiwiaGFybW9ueSIsInRyaWFkIl0sImFudCI6WyJkaXNzb25hbmNlIl19LCJjb3JkIjp7InN5biI6WyJzdHJpbmciLCJyb3BlIiwid2lyZSIsImNhYmxlIl0sImFudCI6W119LCJlbnZ5Ijp7InN5biI6WyJqZWFsb3VzeSIsImNvdmV0b3VzbmVzcyIsImRlc2lyZSIsInJlc2VudG1lbnQiXSwiYW50IjpbImNvbnRlbnRtZW50IiwiZ2VuZXJvc2l0eSJdfSwiamVhbG91c3kiOnsic3luIjpbImVudnkiLCJyZXNlbnRtZW50Iiwic3VzcGljaW9uIiwicG9zc2Vzc2l2ZW5lc3MiXSwiYW50IjpbInRydXN0Iiwic2VjdXJpdHkiXX0sImZsYWlyIjp7InN5biI6WyJzdHlsZSIsInRhbGVudCIsInBhbmFjaGUiLCJlbGVnYW5jZSIsImdpZnQiXSwiYW50IjpbImNsdW1zaW5lc3MiLCJpbmVwdGl0dWRlIl19LCJmbGFyZSI6eyJzeW4iOlsiYmxhemUiLCJidXJzdCIsImZsYXNoIiwid2lkZW4iLCJlcnVwdCJdLCJhbnQiOlsiZGltIiwibmFycm93Il19LCJtYW5uZXIiOnsic3luIjpbIndheSIsIm1ldGhvZCIsImJlaGF2aW9yIiwic3R5bGUiLCJldGlxdWV0dGUiXSwiYW50IjpbXX0sIm1hbm9yIjp7InN5biI6WyJtYW5zaW9uIiwiZXN0YXRlIiwiaGFsbCIsInZpbGxhIl0sImFudCI6W119LCJtYW50bGUiOnsic3luIjpbImNsb2FrIiwicm9sZSIsImxheWVyIiwiYmxhbmtldCIsImNvdmVyIl0sImFudCI6W119LCJtYW50ZWwiOnsic3luIjpbInNoZWxmIiwiZmlyZXBsYWNlIGxlZGdlIl0sImFudCI6W119LCJwb3JlIjp7InN5biI6WyJzdHVkeSBjbG9zZWx5IiwiZXhhbWluZSIsImhvbGUiLCJvcGVuaW5nIl0sImFudCI6WyJza2ltIiwiaWdub3JlIl19LCJwb3VyIjp7InN5biI6WyJmbG93IiwiZGVjYW50IiwicmFpbiBoZWF2aWx5Iiwic3RyZWFtIl0sImFudCI6WyJ0cmlja2xlIiwiZHJpcCJdfSwicHJpbmNpcGFsIjp7InN5biI6WyJjaGllZiIsIm1haW4iLCJsZWFkZXIiLCJwcmltYXJ5IiwiaGVhZCJdLCJhbnQiOlsic2Vjb25kYXJ5Iiwic3Vib3JkaW5hdGUiXX0sInByaW5jaXBsZSI6eyJzeW4iOlsicnVsZSIsImJlbGllZiIsImRvY3RyaW5lIiwidGVuZXQiLCJzdGFuZGFyZCJdLCJhbnQiOltdfSwic3RhdGlvbmFyeSI6eyJzeW4iOlsic3RpbGwiLCJtb3Rpb25sZXNzIiwiZml4ZWQiLCJzdGF0aWMiXSwiYW50IjpbIm1vdmluZyIsIm1vYmlsZSIsImR5bmFtaWMiXX0sInN0YXRpb25lcnkiOnsic3luIjpbInBhcGVyIiwiZW52ZWxvcGVzIiwid3JpdGluZyBtYXRlcmlhbHMiLCJub3RlcGFwZXIiXSwiYW50IjpbXX0sInRyb29wIjp7InN5biI6WyJzb2xkaWVycyIsImdyb3VwIiwiYmFuZCIsImNvbXBhbnkiLCJjcm93ZCJdLCJhbnQiOlsiaW5kaXZpZHVhbCJdfSwidHJvdXBlIjp7InN5biI6WyJjb21wYW55IG9mIHBlcmZvcm1lcnMiLCJjYXN0IiwiZW5zZW1ibGUiXSwiYW50IjpbXX0sImJyaWRhbCI6eyJzeW4iOlsid2VkZGluZyIsIm51cHRpYWwiLCJtYXRyaW1vbmlhbCJdLCJhbnQiOlsiZGl2b3JjZSIsInNlcGFyYXRlIl19LCJicmlkbGUiOnsic3luIjpbImhhcm5lc3MiLCJyZXN0cmFpbiIsImN1cmIiLCJjb250cm9sIl0sImFudCI6WyJyZWxlYXNlIiwiZnJlZSJdfSwiYWxsb3dlZCI6eyJzeW4iOlsicGVybWl0dGVkIiwiYXBwcm92ZWQiLCJhdXRob3JpemVkIiwic2FuY3Rpb25lZCJdLCJhbnQiOlsiZm9yYmlkZGVuIiwiYmFubmVkIl19LCJhbG91ZCI6eyJzeW4iOlsiYXVkaWJseSIsIm91dCBsb3VkIiwidm9jYWxseSJdLCJhbnQiOlsic2lsZW50bHkiLCJxdWlldGx5Il19LCJkZWVyIjp7InN5biI6WyJidWNrIiwiZG9lIiwiZmF3biIsInN0YWciXSwiYW50IjpbXX0sImRlYXIiOnsic3luIjpbImJlbG92ZWQiLCJjaGVyaXNoZWQiLCJleHBlbnNpdmUiLCJjb3N0bHkiXSwiYW50IjpbImhhdGVkIiwiY2hlYXAiXX0sInBlYWsiOnsic3luIjpbInN1bW1pdCIsInRvcCIsInplbml0aCIsImFwZXgiLCJjbGltYXgiXSwiYW50IjpbImJvdHRvbSIsIm5hZGlyIl19LCJwZWVrIjp7InN5biI6WyJnbGFuY2UiLCJwZWVwIiwibG9vayIsImdsaW1wc2UiXSwiYW50IjpbInN0YXJlIiwiZ2F6ZSJdfSwicGlxdWUiOnsic3luIjpbImFubm95IiwiaXJyaXRhdGUiLCJzdGltdWxhdGUiLCJhcm91c2UiLCJyZXNlbnRtZW50Il0sImFudCI6WyJwbGVhc2UiLCJzb290aGUiXX0sImVzcGVjaWFsbHkiOnsic3luIjpbInBhcnRpY3VsYXJseSIsIm5vdGFibHkiLCJzcGVjaWZpY2FsbHkiLCJjaGllZmx5Il0sImFudCI6WyJnZW5lcmFsbHkiLCJicm9hZGx5Il19LCJzcGVjaWFsbHkiOnsic3luIjpbInNwZWNpZmljYWxseSIsInB1cnBvc2VmdWxseSIsImV4cHJlc3NseSJdLCJhbnQiOlsiZ2VuZXJhbGx5Iiwibm9ybWFsbHkiXX0sImdpZyI6eyJzeW4iOlsiY29uY2VydCIsInNob3ciLCJwZXJmb3JtYW5jZSIsImpvYiJdLCJhbnQiOltdfSwiamlnIjp7InN5biI6WyJkYW5jZSIsInRvb2wiLCJmaXh0dXJlIiwibGl2ZWx5IHN0ZXAiXSwiYW50IjpbXX0sImhlYWx0aGZ1bCI6eyJzeW4iOlsiYmVuZWZpY2lhbCIsImdvb2QgZm9yIGhlYWx0aCIsIndob2xlc29tZSJdLCJhbnQiOlsidW5oZWFsdGh5IiwiaGFybWZ1bCJdfSwiaGVhbHRoeSI6eyJzeW4iOlsiZml0Iiwid2VsbCIsInN0cm9uZyIsInJvYnVzdCIsImluIGdvb2Qgc2hhcGUiXSwiYW50IjpbInNpY2siLCJpbGwiLCJ1bmhlYWx0aHkiXX0sInBsYWluIjp7InN5biI6WyJzaW1wbGUiLCJvcmRpbmFyeSIsImNsZWFyIiwiZmxhdGxhbmQiLCJ1bmFkb3JuZWQiXSwiYW50IjpbImZhbmN5IiwiYWRvcm5lZCIsIm1vdW50YWlub3VzIl19LCJwbGFuZSI6eyJzeW4iOlsiYWlycGxhbmUiLCJmbGF0IHN1cmZhY2UiLCJsZXZlbCIsImNhcnBlbnRlciB0b29sIl0sImFudCI6WyJyb3VnaCIsInVuZXZlbiJdfSwidmFpbiI6eyJzeW4iOlsiY29uY2VpdGVkIiwicHJvdWQiLCJmdXRpbGUiLCJ1c2VsZXNzIiwiZW1wdHkiXSwiYW50IjpbImh1bWJsZSIsImVmZmVjdGl2ZSJdfSwidmVpbiI6eyJzeW4iOlsiYmxvb2QgdmVzc2VsIiwic2VhbSIsInN0cmVhayIsImxvZGUiXSwiYW50IjpbXX0sInZhbmUiOnsic3luIjpbIndlYXRoZXJjb2NrIiwid2luZCBpbmRpY2F0b3IiLCJibGFkZSJdLCJhbnQiOltdfX0="))));
+
+// ============================================================
+// REST OF THE JAVASCRIPT (DO NOT MODIFY)
+// ============================================================
+const LS = {
+  get(key, fallback) {
+    try { const v = localStorage.getItem(key); return v !== null ? v : fallback; }
+    catch(e) { return fallback; }
+  },
+  set(key, val) {
+    try { localStorage.setItem(key, val); } catch(e) {}
+  }
+};
+
+function buildGroups() {
+  const n = VOCAB.length;
+  const wordsPerGroup = 10;
+  const numGroups = Math.ceil(n / wordsPerGroup);
+  const groups = [];
+  
+  for (let i = 0; i < numGroups; i++) {
+    const start = i * wordsPerGroup;
+    const end = Math.min(start + wordsPerGroup, n);
+    groups.push(VOCAB.slice(start, end));
+  }
+  
+  return groups;
+}
+
+const GROUPS = buildGroups();
+const NUM_GROUPS = GROUPS.length;
+
+const S = {
+  gIdx: 0,
+  wIdx: 0,
+  sentTab: 0,
+  starred: new Set(JSON.parse(LS.get('wtb_starred', '[]'))),
+  sentences: JSON.parse(LS.get('wtb_sentences', '{}')),
+  quiz: null,
+  quizDone: {},
+  sqQuiz: null,
+};
+
+function saveStarred() { LS.set('wtb_starred', JSON.stringify([...S.starred])); }
+function saveSentences() { LS.set('wtb_sentences', JSON.stringify(S.sentences)); }
+
+function escReg(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+
+function highlightWord(text, word) {
+  const e = escReg(word);
+  const re1 = new RegExp('\\b(' + e + ')\\b', 'gi');
+  if (re1.test(text)) return text.replace(re1, '<span class="hl">$1</span>');
+  const root = escReg(word.substring(0, Math.max(4, Math.floor(word.length * 0.72))));
+  const re2 = new RegExp('\\b(' + root + '\\w*)\\b', 'gi');
+  return text.replace(re2, '<span class="hl">$1</span>');
+}
+
+function blankWord(text, word) {
+  const blank = '<span class="blank">___________</span>';
+  const e = escReg(word);
+  const re1 = new RegExp('\\b' + e + '\\b', 'gi');
+  if (re1.test(text)) return text.replace(re1, blank);
+  const root = escReg(word.substring(0, Math.max(4, Math.floor(word.length * 0.72))));
+  const re2 = new RegExp('\\b' + root + '\\w*\\b', 'gi');
+  return text.replace(re2, blank);
+}
+
+function chapterShort(ch) {
+  const m = ch.match(/Part ([IVX]+)[,\s]+Chapter (\d+)/i);
+  if (m) return 'Pt.' + m[1] + ' · Ch.' + m[2];
+  return ch;
+}
+
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+let toastTimer = null;
+function toast(msg, type = '') {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.className = 'show' + (type ? ' ' + type : '');
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.className = ''; }, 2200);
+}
+
+let currentAudio = null; // Track currently playing audio
+
+function speak(word) {
+  if ('speechSynthesis' in window) {
+    // If audio is playing, stop it (toggle mute)
+    if (currentAudio) {
+      window.speechSynthesis.cancel();
+      currentAudio = null;
+      return;
+    }
+    // Start new audio
+    const u = new SpeechSynthesisUtterance(word);
+    u.lang = 'en-US'; u.rate = 0.85;
+    u.onend = () => { currentAudio = null; };
+    u.onerror = () => { currentAudio = null; };
+    currentAudio = u;
+    window.speechSynthesis.speak(u);
+  }
+
+// Audio for sentences - with toggle support
+function playCurrentSentenceAudio() {
+  try {
+    const sentEn = document.getElementById('sentEn');
+    if (sentEn) {
+      let text = sentEn.textContent;
+      if (text && text !== '—') {
+        text = text.replace(/<[^>]*>/g, '');
+        if (text.trim()) {
+          if ('speechSynthesis' in window) {
+            // Toggle: if audio is playing, stop it; otherwise play
+            if (currentAudio) {
+              window.speechSynthesis.cancel();
+              currentAudio = null;
+            } else {
+              const u = new SpeechSynthesisUtterance(text);
+              u.lang = 'en-US'; u.rate = 0.85;
+              u.onend = () => { currentAudio = null; };
+              u.onerror = () => { currentAudio = null; };
+              currentAudio = u;
+              window.speechSynthesis.speak(u);
+            }
+          }
+        }
+      }
+    }
+  } catch (e) { console.error('Audio error:', e); }
+}
+}
+
+function render() {
+  if (!GROUPS.length || !GROUPS[S.gIdx] || !GROUPS[S.gIdx][S.wIdx]) {
+    console.error('No data available');
+    return;
+  }
+  
+  const group = GROUPS[S.gIdx];
+  const entry = group[S.wIdx];
+  const isStarred = S.starred.has(entry.word);
+
+  document.getElementById('groupNumDisplay').textContent = (S.gIdx + 1) + ' / ' + NUM_GROUPS;
+  document.getElementById('prevGroupBtn').disabled = S.gIdx === 0;
+  document.getElementById('nextGroupBtn').disabled = S.gIdx === NUM_GROUPS - 1;
+  renderGroupDots();
+
+  document.getElementById('wordNumDisplay').textContent = S.wIdx + 1;
+  document.getElementById('groupSizeDisplay').textContent = group.length;
+  document.getElementById('prevWordBtn').disabled = S.wIdx === 0;
+  document.getElementById('nextWordBtn').disabled = S.wIdx === group.length - 1;
+
+  const sb = document.getElementById('starBtn');
+  sb.textContent = isStarred ? '★' : '☆';
+  sb.classList.toggle('starred', isStarred);
+
+  document.getElementById('wordDisplay').textContent = entry.word;
+  const collocationDisplay = document.getElementById('collocationDisplay');
+  if (entry.collocation) {
+    collocationDisplay.textContent = '("' + entry.collocation + '")';
+    collocationDisplay.style.display = 'block';
+  } else {
+    collocationDisplay.style.display = 'none';
+  }
+  document.getElementById('pronDisplay').textContent = '[' + entry.pron + ']';
+  
+  // Remove any existing badge first to prevent duplicates
+  const oldBadge = document.querySelector('#pronDisplay + .badge-pos');
+  if (oldBadge) oldBadge.remove();
+  
+  // Create new badge
+  const posBadgeEl = document.createElement('span');
+  posBadgeEl.className = 'badge badge-pos';
+  posBadgeEl.textContent = '[' + (entry.part_of_speech || '') + ']';
+  posBadgeEl.style.display = 'inline-block';
+  posBadgeEl.style.marginLeft = '8px';
+  document.getElementById('pronDisplay').insertAdjacentElement('afterend', posBadgeEl);
+  
+  document.getElementById('defEn').textContent = entry.def_en;
+  document.getElementById('defZh').textContent = entry.def_zh;
+
+  document.getElementById('tabNovel').classList.toggle('active', S.sentTab === 0);
+  document.getElementById('tabAI').classList.toggle('active', S.sentTab === 1);
+
+  let sentEn, sentZh, sentSource;
+  if (S.sentTab === 0) {
+    sentEn = highlightWord(entry.quote_en, entry.word);
+    sentZh = entry.quote_zh;
+    sentSource = '— ' + BOOK_CONFIG.author + ', <em>' + BOOK_CONFIG.bookName + '</em> · ' + entry.chapter;
+  } else {
+    sentEn = highlightWord(entry.ex_en, entry.word);
+    sentZh = entry.ex_zh;
+    sentSource = '— AI Example · Thematically aligned with <em>' + BOOK_CONFIG.bookName + '</em>';
+  }
+  document.getElementById('sentEn').innerHTML = sentEn;
+  document.getElementById('sentZh').textContent = sentZh;
+  // sentSource display removed
+
+  const sa = SYNAN[entry.word] || { syn: [], ant: [] };
+  document.getElementById('synChips').innerHTML = sa.syn.map(w => `<span class="synan-chip syn">${w}</span>`).join('');
+  document.getElementById('antChips').innerHTML = sa.ant.map(w => `<span class="synan-chip ant">${w}</span>`).join('');
+  document.getElementById('synanBlock').style.display = (sa.syn.length || sa.ant.length) ? 'flex' : 'none';
+
+  const tabFlash = document.getElementById('tabFlashcard'); if (tabFlash) tabFlash.classList.toggle('active', S.sentTab === 2);
+  const flashcardContainer = document.getElementById('flashcardContainer');
+  if (flashcardContainer) {
+    flashcardContainer.style.display = S.sentTab === 2 ? 'block' : 'none';
+    if (S.sentTab === 2) renderFlashcard(); //renderFlashcard();
+  }
+  document.getElementById('sentenceContent').style.display = S.sentTab === 2 ? 'none' : 'block';
+  if (S.sentTab === 2) renderFlashcard(); //renderFlashcard();
+
+  renderStarredSection();
+  renderMySentences();
+
+  document.getElementById('quizStartDesc').textContent =
+    'Test yourself on Group ' + (S.gIdx + 1) + '. Choose the word, then spell it.';
+  const done = S.quizDone[S.gIdx];
+  const badge = document.getElementById('quizScoreBadge');
+  if (done !== undefined) {
+    badge.style.display = 'inline-block';
+    badge.textContent = done.score + ' / ' + done.total + ' correct';
+  } else {
+    badge.style.display = 'none';
+  }
+
+  const cnt = S.starred.size;
+  document.getElementById('starredCount').textContent = cnt;
+  document.getElementById('starredCountHeader').textContent = cnt;
+}
+
+function renderGroupDots() {
+  const wrap = document.getElementById('groupDots');
+  wrap.innerHTML = '';
+  for (let i = 0; i < NUM_GROUPS; i++) {
+    const d = document.createElement('div');
+    d.className = 'group-dot' +
+      (i === S.gIdx ? ' active' : '') +
+      (S.quizDone[i] !== undefined && i !== S.gIdx ? ' done' : '');
+    wrap.appendChild(d);
+  }
+}
+
+function renderStarredSection() {
+  const list = document.getElementById('starredList');
+  list.innerHTML = '';
+  if (S.starred.size === 0) {
+    list.innerHTML = '<div class="starred-empty">No starred words yet. Tap ☆ on any word to save it.</div>';
+  } else {
+    [...S.starred].forEach(word => {
+      const idx = VOCAB.findIndex(v => v.word === word);
+      if (idx === -1) return;
+      const chip = document.createElement('button');
+      chip.className = 'starred-chip';
+      chip.textContent = word;
+      chip.title = VOCAB[idx].def_en;
+      chip.addEventListener('click', () => navigateToWord(idx));
+      list.appendChild(chip);
+    });
+  }
+  renderStarredQuizStart();
+}
+
+function renderMySentences() {
+  const word = GROUPS[S.gIdx][S.wIdx].word;
+  const sents = S.sentences[word] || [];
+  const max = 3;
+
+  const counter = document.getElementById('mySentCounter');
+  counter.textContent = sents.length + ' / ' + max;
+  counter.className = 'my-sent-counter' + (sents.length >= max ? ' full' : '');
+
+  const input = document.getElementById('mySentInput');
+  const saveBtn = document.getElementById('mySentSaveBtn');
+  input.disabled = sents.length >= max;
+  saveBtn.disabled = sents.length >= max;
+  input.placeholder = sents.length >= max
+    ? 'Maximum 3 sentences saved ✓'
+    : 'Write your own sentence using "' + word + '"…';
+
+  const list = document.getElementById('mySentList');
+  list.innerHTML = '';
+  sents.forEach((text, i) => {
+    const item = document.createElement('div');
+    item.className = 'my-sent-item';
+    item.innerHTML =
+      '<span class="my-sent-num">' + (i + 1) + '</span>' +
+      '<span class="my-sent-text">' + escapeHTML(text) + '</span>' +
+      '<button class="my-sent-del" data-idx="' + i + '" title="Delete">✕</button>';
+    item.querySelector('.my-sent-del').addEventListener('click', () => deleteSentence(word, i));
+    list.appendChild(item);
+  });
+}
+
+function escapeHTML(s) {
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function addSentence() {
+  const word = GROUPS[S.gIdx][S.wIdx].word;
+  const input = document.getElementById('mySentInput');
+  const text = input.value.trim();
+  if (!text) { toast('Please write a sentence first.', ''); return; }
+  if (!S.sentences[word]) S.sentences[word] = [];
+  if (S.sentences[word].length >= 3) { toast('Max 3 sentences per word.', ''); return; }
+  const wordLower = word.toLowerCase();
+  const rootLower = wordLower.substring(0, Math.max(4, Math.floor(wordLower.length * 0.72)));
+  if (!text.toLowerCase().includes(rootLower)) {
+    toast('💡 Try to use "' + word + '" in your sentence!', '');
+  }
+  S.sentences[word].push(text);
+  saveSentences();
+  input.value = '';
+  renderMySentences();
+  toast('✓ Sentence saved!', 'good');
+}
+
+function deleteSentence(word, idx) {
+  if (!S.sentences[word]) return;
+  S.sentences[word].splice(idx, 1);
+  if (S.sentences[word].length === 0) delete S.sentences[word];
+  saveSentences();
+  renderMySentences();
+}
+
+function renderStarredQuizStart() {
+  const count = S.starred.size;
+  const canStart = count >= 5;
+  document.getElementById('sqDesc').textContent = canStart
+    ? 'Quiz yourself on all ' + count + ' starred words.'
+    : 'Keep starring words to unlock your personal quiz.';
+  document.getElementById('sqStartBtn').style.display = canStart ? 'inline-block' : 'none';
+  document.getElementById('sqUnlockHint').style.display = canStart ? 'none' : 'block';
+  document.getElementById('sqStarredCount').textContent = count;
+  document.getElementById('sqStartArea').style.display = 'block';
+  document.getElementById('sqQuestionArea').style.display = 'none';
+  document.getElementById('sqResult').style.display = 'none';
+}
+
+function startStarredQuiz() {
+  const starredWords = [...S.starred];
+  if (starredWords.length < 5) return;
+
+  const entries = starredWords
+    .map(w => VOCAB.find(v => v.word === w))
+    .filter(Boolean);
+
+  const questions = shuffle(entries);
+  S.sqQuiz = { questions, qIdx: 0, score: 0, answered: false };
+
+  document.getElementById('sqStartArea').style.display = 'none';
+  document.getElementById('sqQuestionArea').style.display = 'block';
+  document.getElementById('sqResult').style.display = 'none';
+  renderSQQuestion();
+}
+
+function renderSQQuestion() {
+  const q = S.sqQuiz;
+  const entry = q.questions[q.qIdx];
+  const total = q.questions.length;
+
+  document.getElementById('sqQNum').textContent = 'Question ' + (q.qIdx + 1) + ' / ' + total;
+  document.getElementById('sqProgressFill').style.width = ((q.qIdx / total) * 100) + '%';
+  document.getElementById('sqSentence').innerHTML = blankWord(entry.quote_en, entry.word);
+
+  const pool = [...S.starred].filter(w => w !== entry.word);
+  const starredDistractors = shuffle(pool).slice(0, 3);
+  const needed = 3 - starredDistractors.length;
+  let extra = [];
+  if (needed > 0) {
+    extra = shuffle(VOCAB.map(v => v.word).filter(w => w !== entry.word && !S.starred.has(w))).slice(0, needed);
+  }
+  const choices = shuffle([entry.word, ...starredDistractors, ...extra].slice(0, 4));
+
+  const labels = ['A', 'B', 'C', 'D'];
+  const container = document.getElementById('sqChoices');
+  container.innerHTML = '';
+  choices.forEach((word, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'choice-btn';
+    btn.innerHTML = '<span class="choice-label">' + labels[i] + '</span>' + word;
+    btn.dataset.word = word;
+    btn.addEventListener('click', () => checkSQAnswer(word, entry.word, entry.def_en));
+    container.appendChild(btn);
+  });
+
+  const fb = document.getElementById('sqFeedback');
+  fb.style.display = 'none';
+  fb.className = 'quiz-feedback';
+  document.getElementById('sqNextBtn').style.display = 'none';
+  q.answered = false;
+}
+
+function checkSQAnswer(chosen, correct, defHint) {
+  if (S.sqQuiz.answered) return;
+  S.sqQuiz.answered = true;
+
+  document.querySelectorAll('#sqChoices .choice-btn').forEach(btn => {
+    btn.disabled = true;
+    if (btn.dataset.word === correct) btn.classList.add('correct');
+    else if (btn.dataset.word === chosen && chosen !== correct) btn.classList.add('wrong');
+  });
+
+  const fb = document.getElementById('sqFeedback');
+  if (chosen === correct) {
+    S.sqQuiz.score++;
+    fb.className = 'quiz-feedback correct-fb';
+    fb.textContent = '✓ Correct! "' + correct + '" — ' + defHint.split(';')[0] + '.';
+  } else {
+    fb.className = 'quiz-feedback wrong-fb';
+    fb.textContent = '✗ The answer is "' + correct + '" — ' + defHint.split(';')[0] + '.';
+  }
+  fb.style.display = 'block';
+
+  const nextBtn = document.getElementById('sqNextBtn');
+  const isLast = S.sqQuiz.qIdx === S.sqQuiz.questions.length - 1;
+  nextBtn.textContent = isLast ? 'See Results →' : 'Next →';
+  nextBtn.style.display = 'inline-block';
+}
+
+function sqNext() {
+  const q = S.sqQuiz;
+  if (q.qIdx < q.questions.length - 1) {
+    q.qIdx++;
+    renderSQQuestion();
+  } else {
+    const total = q.questions.length;
+    const pct = Math.round((q.score / total) * 100);
+    const emoji = pct >= 80 ? '🎉' : pct >= 60 ? '👍' : '📚';
+    document.getElementById('sqQuestionArea').style.display = 'none';
+    document.getElementById('sqResult').style.display = 'block';
+    document.getElementById('sqProgressFill').style.width = '100%';
+    document.getElementById('sqResultScore').textContent = emoji + ' ' + q.score + ' / ' + total;
+    document.getElementById('sqResultLabel').textContent =
+      pct >= 80 ? 'Excellent — your starred words are solid!' :
+      pct >= 60 ? 'Good progress. Review the ones you missed.' :
+                  'Keep studying — revisit your starred words.';
+  }
+}
+
+function goGroup(idx) {
+  S.gIdx = Math.max(0, Math.min(NUM_GROUPS - 1, idx));
+  S.wIdx = 0;
+  S.sentTab = 0;
+  resetQuizUI();
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function goWord(idx) {
+  const group = GROUPS[S.gIdx];
+  S.wIdx = Math.max(0, Math.min(group.length - 1, idx));
+  S.sentTab = 0;
+  render();
+}
+
+function navigateToWord(vocabIdx) {
+  let cumulative = 0;
+  for (let g = 0; g < NUM_GROUPS; g++) {
+    if (vocabIdx < cumulative + GROUPS[g].length) {
+      S.gIdx = g;
+      S.wIdx = vocabIdx - cumulative;
+      S.sentTab = 0;
+      resetQuizUI();
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    cumulative += GROUPS[g].length;
+  }
+}
+
+function toggleStar() {
+  const word = GROUPS[S.gIdx][S.wIdx].word;
+  if (S.starred.has(word)) {
+    S.starred.delete(word);
+    toast('Removed from starred', '');
+  } else {
+    S.starred.add(word);
+    toast('⭐ Starred: ' + word, 'gold');
+  }
+  saveStarred();
+  render();
+}
+
+function resetQuizUI() {
+  S.quiz = null;
+  document.getElementById('quizBody').classList.remove('open');
+  document.getElementById('quizToggleIcon').classList.remove('open');
+  document.getElementById('quizStartArea').style.display = 'block';
+  document.getElementById('quizQuestionArea').style.display = 'none';
+  document.getElementById('quizResult').style.display = 'none';
+}
+
+function startQuiz() {
+  const group = GROUPS[S.gIdx];
+  const questions = shuffle(group.map((entry, i) => ({ entry, groupIdx: i })));
+  S.quiz = {
+    questions,
+    qIdx: 0,
+    phase: 1,
+    score: 0,
+    spellScore: 0,
+    answered: false,
+  };
+  document.getElementById('quizStartArea').style.display = 'none';
+  document.getElementById('quizQuestionArea').style.display = 'block';
+  document.getElementById('quizResult').style.display = 'none';
+  renderQuestion();
+}
+
+function renderQuestion() {
+  const q = S.quiz;
+  const { entry } = q.questions[q.qIdx];
+  const total = q.questions.length;
+  const step = q.qIdx * 2 + (q.phase - 1);
+  const totalSteps = total * 2;
+
+  document.getElementById('quizQNum').textContent =
+    'Word ' + (q.qIdx + 1) + ' / ' + total + ' · ' + (q.phase === 1 ? 'Part 1: Choose' : 'Part 2: Spell');
+  document.getElementById('quizProgressFill').style.width = ((step / totalSteps) * 100) + '%';
+
+  document.getElementById('quizNextBtn').style.display = 'none';
+
+  if (q.phase === 1) {
+    document.getElementById('quizPhase1').style.display = 'block';
+    document.getElementById('quizPhase2').style.display = 'none';
+
+    document.getElementById('quizSentence').innerHTML = blankWord(entry.quote_en, entry.word);
+
+    const group = GROUPS[S.gIdx];
+    const distractors = shuffle(group.map(w => w.word).filter(w => w !== entry.word)).slice(0, 3);
+    const choices = shuffle([entry.word, ...distractors]);
+    const labels = ['A', 'B', 'C', 'D'];
+    const container = document.getElementById('quizChoices');
+    container.innerHTML = '';
+    choices.forEach((word, i) => {
+      const btn = document.createElement('button');
+      btn.className = 'choice-btn';
+      btn.innerHTML = '<span class="choice-label">' + labels[i] + '</span>' + word;
+      btn.dataset.word = word;
+      btn.addEventListener('click', () => checkAnswer(word, entry.word));
+      container.appendChild(btn);
+    });
+
+    const fb = document.getElementById('quizFeedback');
+    fb.style.display = 'none';
+    fb.className = 'quiz-feedback';
+    q.answered = false;
+
+  } else {
+    document.getElementById('quizPhase1').style.display = 'none';
+    document.getElementById('quizPhase2').style.display = 'block';
+    renderQuizSpell(entry);
+  }
+}
+
+function renderQuizSpell(entry) {
+  const word = entry.word.toLowerCase();
+  document.getElementById('qSpellSentence').innerHTML = highlightWord(entry.ex_en, entry.word)
+    .replace(/<span class="hl">([^<]+)<\/span>/gi, '<span class="hl">_____<\/span>');
+
+  const boxes = document.getElementById('qSpellBoxes');
+  boxes.innerHTML = '';
+  for (let i = 0; i < word.length; i++) {
+    if (word[i] === '-') {
+      const sep = document.createElement('div');
+      sep.style.cssText = 'width:10px;display:flex;align-items:center;justify-content:center;color:var(--muted2);font-weight:900;font-size:1.2rem;';
+      sep.textContent = '-';
+      boxes.appendChild(sep);
+    } else {
+      const b = document.createElement('div');
+      b.className = 'spell-box' + (i === 0 ? ' cursor' : '');
+      b.dataset.idx = i;
+      boxes.appendChild(b);
+    }
+  }
+  const inp = document.getElementById('qSpellInput');
+  inp.value = '';
+  inp.placeholder = word.length + ' letters';
+  const fb = document.getElementById('qSpellFeedback');
+  fb.style.display = 'none';
+  fb.className = 'quiz-feedback';
+  document.getElementById('qSpellRevealBtn').style.display = 'block';
+  updateQSpellBoxes('');
+}
+
+function updateQSpellBoxes(typed) {
+  const entry = S.quiz.questions[S.quiz.qIdx].entry;
+  const word = entry.word.toLowerCase().replace(/-/g, '');
+  const t = typed.toLowerCase();
+  const allBoxes = document.querySelectorAll('#qSpellBoxes .spell-box');
+  allBoxes.forEach((b, i) => {
+    b.className = 'spell-box';
+    if (i < t.length) { b.textContent = t[i]; b.classList.add('filled'); }
+    else { b.textContent = ''; if (i === t.length) b.classList.add('cursor'); }
+  });
+}
+
+function checkQuizSpelling() {
+  const entry = S.quiz.questions[S.quiz.qIdx].entry;
+  const word = entry.word.toLowerCase();
+  const typed = document.getElementById('qSpellInput').value.trim().toLowerCase();
+  const fb = document.getElementById('qSpellFeedback');
+  if (!typed) { toast('Type the word first!', ''); return; }
+
+  const allBoxes = document.querySelectorAll('#qSpellBoxes .spell-box');
+  const wordClean = word.replace(/-/g, '');
+  const typedClean = typed.replace(/-/g, '');
+
+  if (typedClean === wordClean) {
+    S.quiz.spellScore++;
+    allBoxes.forEach(b => { b.className = 'spell-box correct'; });
+    fb.className = 'quiz-feedback correct-fb';
+    fb.textContent = '✓ Perfect spelling!';
+    toast('✓ Spelled correctly!', 'good');
+  } else {
+    const wordArr = wordClean.split('');
+    allBoxes.forEach((b, i) => {
+      b.className = 'spell-box';
+      const ch = typedClean[i] || '';
+      b.textContent = ch || wordArr[i];
+      if (!ch) b.classList.add('wrong');
+      else if (ch === wordArr[i]) b.classList.add('correct');
+      else { b.classList.add('wrong'); b.textContent = ch; }
+    });
+    fb.className = 'quiz-feedback wrong-fb';
+    fb.textContent = '✗ The word is "' + entry.word + '".';
+  }
+  fb.style.display = 'block';
+  document.getElementById('qSpellRevealBtn').style.display = 'none';
+  const isLast = S.quiz.qIdx === S.quiz.questions.length - 1;
+  const nextBtn = document.getElementById('quizNextBtn');
+  nextBtn.textContent = isLast ? 'See Results →' : 'Next Word →';
+  nextBtn.style.display = 'inline-block';
+}
+
+function checkAnswer(chosen, correct) {
+  if (S.quiz.answered) return;
+  S.quiz.answered = true;
+
+  const btns = document.querySelectorAll('.choice-btn');
+  btns.forEach(btn => {
+    btn.disabled = true;
+    if (btn.dataset.word === correct) btn.classList.add('correct');
+    else if (btn.dataset.word === chosen && chosen !== correct) btn.classList.add('wrong');
+  });
+
+  const fb = document.getElementById('quizFeedback');
+  if (chosen === correct) {
+    S.quiz.score++;
+    fb.className = 'quiz-feedback correct-fb';
+    fb.textContent = '✓ Correct! "' + correct + '" is right.';
+  } else {
+    // Auto-star word on wrong answer
+    S.starred.add(correct);
+    saveStarred();
+    fb.className = 'quiz-feedback wrong-fb';
+    fb.textContent = '✗ The answer is "' + correct + '".';
+  }
+  fb.style.display = 'block';
+
+  const nextBtn = document.getElementById('quizNextBtn');
+  nextBtn.textContent = 'Next: Spell It →';
+  nextBtn.style.display = 'inline-block';
+}
+
+function quizNext() {
+  const q = S.quiz;
+  const total = q.questions.length;
+  if (q.phase === 1) {
+    q.phase = 2;
+    renderQuestion();
+  } else if (q.qIdx < total - 1) {
+    q.qIdx++;
+    q.phase = 1;
+    renderQuestion();
+  } else {
+    const mcPct = Math.round((q.score / total) * 100);
+    const spPct = Math.round((q.spellScore / total) * 100);
+    const combined = q.score + q.spellScore;
+    const combMax = total * 2;
+    const emoji = mcPct >= 80 ? '🎉' : mcPct >= 60 ? '👍' : '📚';
+    document.getElementById('quizQuestionArea').style.display = 'none';
+    document.getElementById('quizResult').style.display = 'block';
+    document.getElementById('quizProgressFill').style.width = '100%';
+    document.getElementById('quizResultScore').textContent = emoji + ' ' + combined + ' / ' + combMax;
+    document.getElementById('quizResultLabel').textContent =
+      '📖 Choose: ' + q.score + '/' + total + '  ·  ✏️ Spell: ' + q.spellScore + '/' + total + (
+        mcPct >= 80 && spPct >= 80 ? '  —  Outstanding!' :
+        mcPct >= 60 ? '  —  Good work! Review the ones you missed.' :
+        '  —  Keep studying — you\'ll get there!'
+      );
+    S.quizDone[S.gIdx] = { score: combined, total: combMax };
+    render();
+  }
+}
+
+function updateBoxes(typed) {
+  const entry = GROUPS[S.gIdx][S.wIdx];
+  const word = entry.word.toLowerCase().replace(/-/g, '');
+  const t = typed.toLowerCase();
+  const allBoxes = document.querySelectorAll('.spell-box');
+
+  allBoxes.forEach((b, i) => {
+    b.className = 'spell-box';
+    if (i < t.length) {
+      b.textContent = t[i];
+      b.classList.add('filled');
+    } else {
+      b.textContent = '';
+      if (i === t.length) b.classList.add('cursor');
+    }
+  });
+}
+
+function checkSpelling() {
+  const entry = GROUPS[S.gIdx][S.wIdx];
+  const word = entry.word.toLowerCase();
+  const typed = document.getElementById('spellInput').value.trim().toLowerCase();
+  const fb = document.getElementById('spellFeedback');
+
+  if (!typed) { toast('Type the word first!', ''); return; }
+
+  const allBoxes = document.querySelectorAll('.spell-box');
+  const wordClean = word.replace(/-/g, '');
+  const typedClean = typed.replace(/-/g, '');
+
+  if (typedClean === wordClean) {
+    allBoxes.forEach(b => { b.className = 'spell-box correct'; b.textContent = b.textContent || ''; });
+    fb.className = 'spell-feedback ok';
+    fb.textContent = '✓ Correct! You spelled "' + entry.word + '" perfectly.';
+    toast('✓ Spelled correctly!', 'good');
+  } else {
+    const wordArr = wordClean.split('');
+    allBoxes.forEach((b, i) => {
+      b.className = 'spell-box';
+      const ch = typedClean[i] || '';
+      b.textContent = ch || wordArr[i];
+      if (!ch)          b.classList.add('wrong');
+      else if (ch === wordArr[i]) b.classList.add('correct');
+      else              { b.classList.add('wrong'); b.textContent = ch; }
+    });
+    fb.className = 'spell-feedback err';
+    fb.textContent = '✗ Not quite. The word is "' + entry.word + '".';
+  }
+  fb.style.display = 'block';
+  document.getElementById('spellRevealBtn').style.display = 'none';
+}
+
+document.getElementById('prevGroupBtn').addEventListener('click', () => goGroup(S.gIdx - 1));
+document.getElementById('nextGroupBtn').addEventListener('click', () => goGroup(S.gIdx + 1));
+document.getElementById('prevWordBtn').addEventListener('click', () => goWord(S.wIdx - 1));
+document.getElementById('nextWordBtn').addEventListener('click', () => goWord(S.wIdx + 1));
+document.getElementById('starBtn').addEventListener('click', toggleStar);
+  document.getElementById('speakBtn').addEventListener('click', () => speak(GROUPS[S.gIdx][S.wIdx].word));
+  const sentenceBtn = document.getElementById('sentenceHearBtn');
+  if (sentenceBtn) {
+    sentenceBtn.addEventListener('click', () => {
+      const sentEn = document.getElementById('sentEn');
+      if (sentEn) {
+        let text = sentEn.textContent;
+        if (text && text !== '—') {
+          text = text.replace(/<[^>]*>/g, '');
+          if (text.trim()) speak(text);
+        }
+      }
+    });
+  }
+document.getElementById('speakBtn2').addEventListener('click', () => speak(GROUPS[S.gIdx][S.wIdx].word));
+document.getElementById('tabNovel').addEventListener('click', () => { S.sentTab = 0; render(); });
+document.getElementById('tabAI').addEventListener('click',   () => { S.sentTab = 1; render(); });
+const tabFlashcard = document.getElementById('tabFlashcard');
+if (tabFlashcard) tabFlashcard.addEventListener('click', () => { S.sentTab = 2; flashcardState.index = 0; render(); if (document.getElementById('flashcardContainer')) renderFlashcard(); });
+document.getElementById('mySentSaveBtn').addEventListener('click', addSentence);
+document.getElementById('mySentInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter') { e.preventDefault(); addSentence(); }
+});
+document.getElementById('sqStartBtn').addEventListener('click', startStarredQuiz);
+document.getElementById('sqNextBtn').addEventListener('click', sqNext);
+document.getElementById('sqRetryBtn').addEventListener('click', startStarredQuiz);
+document.getElementById('sqResetBtn').addEventListener('click', renderStarredQuizStart);
+document.getElementById('quizHeader').addEventListener('click', () => {
+  const body = document.getElementById('quizBody');
+  const icon = document.getElementById('quizToggleIcon');
+  const open = body.classList.toggle('open');
+  icon.classList.toggle('open', open);
+});
+document.getElementById('quizStartBtn').addEventListener('click', startQuiz);
+document.getElementById('quizSkipBtn').addEventListener('click', () => {
+  document.getElementById('quizBody').classList.remove('open');
+  document.getElementById('quizToggleIcon').classList.remove('open');
+});
+document.getElementById('qSpellInput').addEventListener('input', e => {
+  updateQSpellBoxes(e.target.value);
+});
+document.getElementById('qSpellInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter') { e.preventDefault(); checkQuizSpelling(); }
+});
+document.getElementById('qSpellCheckBtn').addEventListener('click', checkQuizSpelling);
+document.getElementById('qSpellRevealBtn').addEventListener('click', () => {
+  const entry = S.quiz.questions[S.quiz.qIdx].entry;
+  const fb = document.getElementById('qSpellFeedback');
+  fb.className = 'quiz-feedback wrong-fb';
+  fb.textContent = 'The word is "' + entry.word + '". Try again next time!';
+  fb.style.display = 'block';
+  document.getElementById('qSpellRevealBtn').style.display = 'none';
+  const allBoxes = document.querySelectorAll('#qSpellBoxes .spell-box');
+  const wordClean = entry.word.toLowerCase().replace(/-/g,'');
+  allBoxes.forEach((b, i) => { b.className = 'spell-box wrong'; b.textContent = wordClean[i] || ''; });
+  const isLast = S.quiz.qIdx === S.quiz.questions.length - 1;
+  const nextBtn = document.getElementById('quizNextBtn');
+  nextBtn.textContent = isLast ? 'See Results →' : 'Next Word →';
+  nextBtn.style.display = 'inline-block';
+});
+document.getElementById('quizNextBtn').addEventListener('click', quizNext);
+document.getElementById('quizRetryBtn').addEventListener('click', () => {
+  document.getElementById('quizResult').style.display = 'none';
+  document.getElementById('quizStartArea').style.display = 'block';
+});
+document.getElementById('quizCloseBtn').addEventListener('click', () => {
+  document.getElementById('quizBody').classList.remove('open');
+  document.getElementById('quizToggleIcon').classList.remove('open');
+});
+document.getElementById('starredHeader').addEventListener('click', () => {
+  const body = document.getElementById('starredBody');
+  const icon = document.getElementById('starredToggleIcon');
+  const open = body.classList.toggle('open');
+  icon.classList.toggle('open', open);
+});
+document.getElementById('starredToggleBtn').addEventListener('click', () => {
+  const body = document.getElementById('starredBody');
+  const icon = document.getElementById('starredToggleIcon');
+  body.classList.add('open');
+  icon.classList.add('open');
+  document.getElementById('starredSection').scrollIntoView({ behavior: 'smooth' });
+});
+// [Spell listener removed - Spell tab replaced with Flashcard]
+// [Spell listener removed - Spell tab replaced with Flashcard]
+// // [Spell listener removed - Spell tab replaced with Flashcard] /* REMOVED - Spell tab no longer exists */
+const flashPrevBtn = document.getElementById('flashPrevBtn');
+if (flashPrevBtn) flashPrevBtn.addEventListener('click', flashcardPrev);
+const flashNextBtn = document.getElementById('flashNextBtn');
+if (flashNextBtn) flashNextBtn.addEventListener('click', flashcardNext);
+const flashStarBtn = document.getElementById('flashStarBtn');
+if (flashStarBtn) flashStarBtn.addEventListener('click', toggleFlashcardStar);
+// // [Spell listener removed - Spell tab replaced with Flashcard]
+document.addEventListener('keydown', e => {
+  const tag = document.activeElement.tagName;
+  if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+  switch(e.key) {
+    case 'ArrowRight': e.preventDefault(); goWord(S.wIdx + 1); break;
+    case 'ArrowLeft':  e.preventDefault(); goWord(S.wIdx - 1); break;
+    case 'ArrowUp':    e.preventDefault(); goGroup(S.gIdx - 1); break;
+    case 'ArrowDown':  e.preventDefault(); goGroup(S.gIdx + 1); break;
+    case 's': case 'S': toggleStar(); break;
+    case 'p': case 'P': speak(GROUPS[S.gIdx][S.wIdx].word); break;
+    case '1': S.sentTab = 0; render(); break;
+    case '2': S.sentTab = 1; render(); break;
+  }
+});
+
+// ── Print functions ──────────────────────────────────────────
+function openPrintModal() {
+  const grp = GROUPS[S.gIdx];
+  document.getElementById('printGroupLabel').textContent = 'Group ' + (S.gIdx + 1);
+  document.getElementById('printGroupCount').textContent = grp.length;
+  document.getElementById('printAllCount').textContent = VOCAB.length;
+  document.getElementById('printModal').style.display = 'block';
+}
+
+function closePrintModal() {
+  document.getElementById('printModal').style.display = 'none';
+}
+
+function doPrint() {
+  const scope = document.querySelector('input[name="printScope"]:checked').value;
+  const words = scope === 'group' ? GROUPS[S.gIdx] : VOCAB;
+  const groupLabel = scope === 'group' ? 'Group ' + (S.gIdx + 1) : 'All Words';
+
+  const rows = words.map((entry, i) => {
+    const sa = SYNAN[entry.word] || { syn: [], ant: [] };
+    const synText = sa.syn.length ? sa.syn.join(', ') : '—';
+    const antText = sa.ant.length ? sa.ant.join(', ') : '—';
+    return `
+      <div class="pe">
+        <div class="pe-head">
+          <span class="pe-num">${i + 1}</span>
+          <span class="pe-word">${entry.word}</span>
+          <span class="pe-pron">${entry.pron}</span>
+          <span class="pe-ch">${entry.chapter}</span>
+        </div>
+        <div class="pe-def">${entry.def_en}</div>
+        <div class="pe-def zh">${entry.def_zh}</div>
+        <div class="pe-synan">
+          <span class="pe-label syn">SYN</span>${synText}
+          &nbsp;&nbsp;<span class="pe-label ant">ANT</span>${antText}
+        </div>
+        <div class="pe-sent">
+          <span class="pe-sent-label">📖</span>
+          <span>${entry.quote_en}</span>
+        </div>
+        <div class="pe-sent zh">
+          <span class="pe-sent-label"></span>
+          <span>${entry.quote_zh}</span>
+        </div>
+        <div class="pe-sent ex">
+          <span class="pe-sent-label">💡</span>
+          <span>${entry.ex_en}</span>
+        </div>
+        <div class="pe-sent zh">
+          <span class="pe-sent-label"></span>
+          <span>${entry.ex_zh}</span>
+        </div>
+      </div>`;
+  }).join('');
+
+  const html = `<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>${BOOK_CONFIG.bookName} — Vocabulary (${groupLabel})</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, 'Songti SC', 'SimSun', serif;
+    font-size: 9.5pt;
+    color: #111;
+    background: white;
+    padding: 14mm 12mm;
+  }
+  h1 {
+    font-size: 15pt;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 3pt;
+    letter-spacing: .02em;
+  }
+  .subtitle {
+    text-align: center;
+    font-size: 9pt;
+    color: #555;
+    margin-bottom: 12pt;
+    padding-bottom: 8pt;
+    border-bottom: 1.5pt solid #333;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 14pt;
+  }
+  .pe {
+    border-bottom: .5pt solid #ccc;
+    padding: 7pt 0 6pt;
+    break-inside: avoid;
+  }
+  .pe-head {
+    display: flex;
+    align-items: baseline;
+    gap: 5pt;
+    margin-bottom: 2pt;
+    flex-wrap: wrap;
+  }
+  .pe-num {
+    font-size: 7.5pt;
+    color: #888;
+    min-width: 16pt;
+  }
+  .pe-word {
+    font-size: 12pt;
+    font-weight: 700;
+    color: #111;
+    letter-spacing: .01em;
+  }
+  .pe-pron {
+    font-size: 8pt;
+    color: #555;
+    font-style: italic;
+  }
+  .pe-ch {
+    font-size: 7.5pt;
+    color: #888;
+    margin-left: auto;
+  }
+  .pe-def {
+    font-size: 8.5pt;
+    color: #222;
+    margin-bottom: 1.5pt;
+    line-height: 1.4;
+  }
+  .pe-def.zh {
+    color: #444;
+    font-size: 8pt;
+    margin-bottom: 3pt;
+  }
+  .pe-synan {
+    font-size: 8pt;
+    margin-bottom: 3.5pt;
+    color: #333;
+    line-height: 1.5;
+  }
+  .pe-label {
+    font-size: 7pt;
+    font-weight: 700;
+    padding: 1pt 4pt;
+    border-radius: 3pt;
+    margin-right: 3pt;
+    letter-spacing: .04em;
+  }
+  .pe-label.syn {
+    background: #e6faf4;
+    color: #1a7a55;
+    border: .5pt solid #aadec8;
+  }
+  .pe-label.ant {
+    background: #fef0f2;
+    color: #a02040;
+    border: .5pt solid #f0b0bc;
+  }
+  .pe-sent {
+    font-size: 8pt;
+    line-height: 1.45;
+    color: #333;
+    display: flex;
+    gap: 4pt;
+    margin-top: 1.5pt;
+  }
+  .pe-sent.ex { color: #1a4a70; }
+  .pe-sent.zh { color: #555; margin-top: 1pt; }
+  .pe-sent-label {
+    font-size: 8pt;
+    min-width: 12pt;
+    flex-shrink: 0;
+  }
+  .footer {
+    position: running(footer);
+    font-size: 7.5pt;
+    color: #888;
+    text-align: center;
+  }
+  @page {
+    margin: 14mm 12mm 18mm;
+    @bottom-center { content: element(footer); }
+  }
+  @media print {
+    .footer { display: block; }
+  }
+</style>
+</head>
+<body>
+<h1>${BOOK_CONFIG.bookName} Vocabulary</h1>
+<div class="subtitle">${BOOK_CONFIG.author} &nbsp;·&nbsp; ${groupLabel} &nbsp;·&nbsp; ${words.length} words &nbsp;·&nbsp; 📖 Novel sentence &nbsp; 💡 AI example sentence</div>
+<div class="footer">${BOOK_CONFIG.bookName} — ${BOOK_CONFIG.author} &nbsp;|&nbsp; ${groupLabel}</div>
+<div class="grid">${rows}</div>
+</body>
+</html>`;
+
+  closePrintModal();
+  const win = window.open('', '_blank');
+  win.document.write(html);
+  win.document.close();
+  win.focus();
+  setTimeout(() => win.print(), 400);
+}
+
+let flashcardState = { side: 'word', index: 0 };
+
+function speakFlashcard() {
+  const group = GROUPS[S.gIdx];
+  const word = group[flashcardState.index].word;
+  speak(word);
+}
+
+function toggleFlashcard() {
+  const inner = document.getElementById('flashInner');
+  const label = document.getElementById('flashLabel');
+  const content = document.getElementById('flashContent');
+  
+  const group = GROUPS[S.gIdx];
+  const entry = group[flashcardState.index];
+  
+  if (flashcardState.side === 'word') {
+    flashcardState.side = 'def-en';
+    label.textContent = 'English Definition';
+    const pos = entry.part_of_speech || entry.pos || 'word';
+    content.innerHTML = '<span class="flashcard-pos">[' + pos + ']</span>' + entry.def_en;
+    content.className = 'flashcard-content flashcard-def-en';
+    inner.style.background = 'linear-gradient(160deg, rgba(26,74,112,.85), rgba(14,34,48,.95))';
+  } else if (flashcardState.side === 'def-en') {
+    flashcardState.side = 'def-zh';
+    label.textContent = 'Chinese Definition';
+    const pos2 = entry.part_of_speech || entry.pos || 'word';
+    content.innerHTML = '<span class="flashcard-pos">[' + pos2 + ']</span>' + entry.def_zh;
+    content.className = 'flashcard-content flashcard-def-zh';
+    inner.style.background = 'linear-gradient(160deg, rgba(50,34,90,.85), rgba(30,20,50,.95))';
+  } else {
+    flashcardState.side = 'word';
+    label.textContent = 'Word';
+    content.innerHTML = '<div class="flashcard-word-main">' + entry.word + '</div>' + '<div class="flashcard-pron">[' + (entry.pron || '') + ']</div>' + '<div class="flashcard-pos-display">[' + (entry.part_of_speech || '') + ']</div>' + '<button class="flashcard-hear" onclick="speakFlashcard()" data-word="' + entry.word.replace(/'/g, "\\'") + '">🔊 Hear</button>';
+    content.className = 'flashcard-content';
+    inner.style.background = 'linear-gradient(160deg, rgba(14,34,48,.85), rgba(11,27,36,.95))';
+  }
+}
+
+function renderFlashcard() {
+  const container = document.getElementById('flashcardContainer');
+  if (!container) return; // Exit if flashcard container doesn't exist
+  
+  const group = GROUPS[S.gIdx];
+  const entry = group[flashcardState.index];
+  const isStarred = S.starred.has(entry.word);
+  
+  flashcardState.side = 'word';
+  
+  const inner = document.getElementById('flashInner');
+  const label = document.getElementById('flashLabel');
+  const content = document.getElementById('flashContent');
+  
+  label.textContent = 'Word';
+  content.innerHTML = '<div class="flashcard-word-main">' + entry.word + '</div><div class="flashcard-pron">[' + (entry.pron || '') + ']</div><div class="flashcard-pos-display">[' + (entry.part_of_speech || '') + ']</div><button class="flashcard-hear" id="flashHearBtn" onclick="speakFlashcard()">🔊 Hear</button>';
+  content.className = 'flashcard-content';
+  inner.style.background = 'linear-gradient(160deg, rgba(14,34,48,.85), rgba(11,27,36,.95))';
+  
+  document.getElementById('flashProgress').textContent = (flashcardState.index + 1) + ' / ' + group.length;
+  document.getElementById('flashPrevBtn').disabled = flashcardState.index === 0;
+  document.getElementById('flashNextBtn').disabled = flashcardState.index === group.length - 1;
+  
+  const starBtn = document.getElementById('flashStarBtn');
+  starBtn.textContent = isStarred ? '⭐' : '☆';
+  starBtn.classList.toggle('starred', isStarred);
+}
+
+function flashcardPrev() {
+  if (flashcardState.index > 0) {
+    flashcardState.index--;
+    renderFlashcard();
+  }
+}
+
+function flashcardNext() {
+  const group = GROUPS[S.gIdx];
+  if (flashcardState.index < group.length - 1) {
+    flashcardState.index++;
+    renderFlashcard();
+  }
+}
+
+function toggleFlashcardStar() {
+  const group = GROUPS[S.gIdx];
+  const word = group[flashcardState.index].word;
+  if (S.starred.has(word)) {
+    S.starred.delete(word);
+  } else {
+    S.starred.add(word);
+  }
+  saveStarred();
+  renderFlashcard();
+}
+
+// Initialize
+
+// ===== PROFESSIONAL FEATURES: Help, Settings, Progress =====
+
+function openHelpModal() {
+  document.getElementById('helpModal').style.display = 'block';
+}
+
+function closeHelpModal() {
+  document.getElementById('helpModal').style.display = 'none';
+}
+
+function toggleKeyboardHints(checked) {
+  appSettings.showKeyboardHints = checked;
+  localStorage.setItem('wtt_settings', JSON.stringify(appSettings));
+}
+
+function resetProgress() {
+  if (confirm('Reset all progress, stars, and sentences? This cannot be undone.')) {
+    localStorage.removeItem('wtt_starred');
+    localStorage.removeItem('wtt_sentences');
+    localStorage.removeItem('wtt_quiz_done');
+    location.reload();
+  }
+}
+
+function updateProgressTracking() {
+  const masteredCount = Object.keys(S.quizDone || {}).filter(k => S.quizDone[k]).length;
+  const total = VOCAB.length;
+  document.getElementById('progressBadge').textContent = masteredCount + '/' + total + ' mastered';
+  document.getElementById('progressFill').style.width = (masteredCount / total * 100) + '%';
+}
+
+// Load settings on init
+function loadSettings() {
+  // Update progress tracking if VOCAB exists
+  if (typeof VOCAB !== 'undefined') {
+    updateProgressTracking();
+  }
+}
+
+// Call on page load
+document.addEventListener('DOMContentLoaded', function() {
+  loadSettings();
+});
+
+if (VOCAB.length > 1) {
+  // Now that VOCAB is loaded, initialize settings and progress
+  loadSettings();
+  render();
+} else {
+  document.getElementById('wordDisplay').textContent = 'Add Data';
+  document.getElementById('defEn').textContent = 'Please paste your 100 vocabulary words into the VOCAB array.';
+}
+</script>
+
+<!-- Print Modal -->
+<div id="printModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,.75); z-index:9999; overflow-y:auto; padding:20px;">
+  <div style="max-width:520px; margin:0 auto; background:var(--panel); border:1px solid var(--s35); border-radius:16px; padding:28px 24px;">
+    <h2 style="font-family:Georgia,serif; color:var(--good); margin-bottom:6px; font-size:1.3rem;">🖨️ Print Vocabulary</h2>
+    <p style="color:var(--muted); font-size:.85rem; margin-bottom:20px;">Each entry includes word, pronunciation, definitions, synonyms &amp; antonyms, and both sentences.</p>
+    <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:22px;">
+      <label style="display:flex; align-items:center; gap:10px; cursor:pointer; color:var(--text); font-weight:600; font-size:.95rem;">
+        <input type="radio" name="printScope" value="group" checked style="accent-color:var(--good); width:16px; height:16px;">
+        Current group only (<span id="printGroupLabel">Group 1</span> · <span id="printGroupCount">10</span> words)
+      </label>
+      <label style="display:flex; align-items:center; gap:10px; cursor:pointer; color:var(--text); font-weight:600; font-size:.95rem;">
+        <input type="radio" name="printScope" value="all" style="accent-color:var(--good); width:16px; height:16px;">
+        All words (<span id="printAllCount">100</span> words)
+      </label>
+    </div>
+    <div style="display:flex; gap:10px;">
+      <button onclick="doPrint()" style="flex:1; background:var(--good); color:#06131a; border:none; border-radius:10px; padding:11px; font-weight:800; font-size:.95rem; cursor:pointer;">Print / Save PDF</button>
+      <button onclick="closePrintModal()" style="flex:1; background:var(--panel2); color:var(--muted); border:1px solid var(--s35); border-radius:10px; padding:11px; font-weight:700; font-size:.95rem; cursor:pointer;">Cancel</button>
+    </div>
+  </div>
+</div>
+<script>(function() {
+  try {
+    var themeToggle = document.getElementById("themeToggle");
+    if (!themeToggle) return;
+    var html = document.documentElement;
+    var savedTheme = "dark";
+    function applyTheme(theme) {
+      if (theme === "light") {
+        html.setAttribute("data-theme", "light");
+        document.body.setAttribute("data-theme", "light");
+        themeToggle.textContent = "☀️";
+        localStorage.setItem("wtt_app_theme", "light");
+      } else {
+        html.removeAttribute("data-theme");
+        document.body.removeAttribute("data-theme");
+        themeToggle.textContent = "🌙";
+        localStorage.setItem("wtt_app_theme", "dark");
+      }
+    }
+    applyTheme(savedTheme);
+    themeToggle.addEventListener("click", function(e) {
+      e.preventDefault();
+      var current = html.getAttribute("data-theme") || "dark";
+      applyTheme(current === "light" ? "dark" : "light");
+    });
+  } catch(e) { console.warn("Theme toggle error:", e); }
+})();
+</script>
+</body>
+</html>
